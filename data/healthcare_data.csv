@@ -1,0 +1,1001 @@
+Patient_ID,Age,Gender,Blood_Group,Medical_Condition,Admission_Date,Discharge_Date,Department,Admission_Type,Billing_Amount,Length_of_Stay,Insurance_Provider
+P1001,69,Male,O-,Diabetes,2025-07-22,2025-07-26,Neurology,Urgent,73049,4,Provider B
+P1002,32,Male,AB-,Asthma,2025-04-26,2025-05-03,Neurology,Elective,78366,7,Self Pay
+P1003,89,Female,AB+,Obesity,2024-04-23,2024-04-30,Cardiology,Urgent,85317,7,Provider D
+P1004,78,Male,A+,Asthma,2025-04-21,2025-05-04,Orthopedics,Urgent,64117,13,Provider D
+P1005,38,Male,B-,Arthritis,2025-12-10,2025-12-19,Cardiology,Urgent,61096,9,Self Pay
+P1006,41,Male,A-,Obesity,2024-11-16,2024-11-25,General Medicine,Elective,12910,9,Self Pay
+P1007,20,Male,AB+,Heart Disease,2024-06-27,2024-07-02,Cardiology,Urgent,86383,5,Self Pay
+P1008,39,Female,O-,Diabetes,2024-08-06,2024-08-19,Pulmonology,Elective,76185,13,Provider C
+P1009,70,Male,A+,Arthritis,2025-06-11,2025-06-23,Cardiology,Elective,55248,12,Provider D
+P1010,19,Male,B+,Hypertension,2025-05-06,2025-05-19,Pulmonology,Emergency,79656,13,Provider D
+P1011,47,Male,A+,Hypertension,2024-03-01,2024-03-09,Pulmonology,Emergency,6951,8,Provider C
+P1012,55,Male,A+,Diabetes,2024-02-23,2024-03-04,Pulmonology,Urgent,70212,10,Self Pay
+P1013,19,Female,B-,Heart Disease,2025-11-10,2025-11-11,General Medicine,Elective,80701,1,Provider B
+P1014,81,Female,A-,Arthritis,2025-06-21,2025-06-30,Cardiology,Emergency,84888,9,Self Pay
+P1015,77,Male,B+,Asthma,2024-03-05,2024-03-13,Cardiology,Urgent,80282,8,Self Pay
+P1016,38,Male,O+,Diabetes,2025-09-03,2025-09-09,General Medicine,Emergency,99533,6,Provider C
+P1017,50,Male,O+,Heart Disease,2025-08-08,2025-08-21,Orthopedics,Emergency,46954,13,Provider D
+P1018,75,Male,AB+,Asthma,2025-12-04,2025-12-07,Neurology,Elective,94719,3,Self Pay
+P1019,39,Male,A+,Hypertension,2024-06-19,2024-06-22,Cardiology,Elective,13804,3,Provider D
+P1020,66,Male,AB-,Hypertension,2024-09-29,2024-10-07,Neurology,Emergency,97705,8,Provider A
+P1021,76,Female,B-,Asthma,2025-11-29,2025-12-04,General Medicine,Emergency,5595,5,Provider D
+P1022,59,Male,AB-,Diabetes,2025-06-18,2025-06-28,Orthopedics,Elective,34592,10,Provider B
+P1023,77,Female,B-,Hypertension,2025-01-25,2025-02-05,Orthopedics,Urgent,45643,11,Provider B
+P1024,32,Female,O+,Arthritis,2025-11-23,2025-12-07,Orthopedics,Elective,67665,14,Self Pay
+P1025,79,Male,AB+,Obesity,2024-11-22,2024-11-29,General Medicine,Emergency,25823,7,Provider D
+P1026,79,Female,AB+,Asthma,2024-04-17,2024-04-22,Pulmonology,Urgent,10972,5,Self Pay
+P1027,64,Female,AB+,Asthma,2024-06-10,2024-06-18,Pulmonology,Emergency,20882,8,Provider C
+P1028,79,Female,B+,Hypertension,2025-03-27,2025-04-06,Neurology,Urgent,71394,10,Provider B
+P1029,68,Female,A-,Diabetes,2024-07-24,2024-08-03,Pulmonology,Emergency,76055,10,Self Pay
+P1030,72,Female,B+,Arthritis,2025-08-12,2025-08-16,Pulmonology,Urgent,28769,4,Provider C
+P1031,81,Female,O-,Diabetes,2024-01-16,2024-01-18,Orthopedics,Urgent,30020,2,Self Pay
+P1032,20,Male,O-,Heart Disease,2024-11-22,2024-11-25,Orthopedics,Emergency,47748,3,Provider D
+P1033,68,Female,AB-,Heart Disease,2025-08-30,2025-09-07,Neurology,Urgent,90374,8,Provider D
+P1034,24,Female,A-,Obesity,2025-10-20,2025-10-31,Cardiology,Elective,49912,11,Provider D
+P1035,38,Female,O+,Hypertension,2024-01-02,2024-01-15,Neurology,Emergency,17879,13,Provider D
+P1036,56,Male,A-,Hypertension,2024-01-10,2024-01-17,Neurology,Elective,38798,7,Provider A
+P1037,35,Female,B-,Hypertension,2025-03-09,2025-03-22,General Medicine,Emergency,94826,13,Provider C
+P1038,21,Male,O-,Obesity,2024-05-04,2024-05-06,General Medicine,Urgent,51073,2,Provider C
+P1039,77,Female,A+,Heart Disease,2024-03-21,2024-03-27,Neurology,Urgent,80791,6,Provider D
+P1040,31,Male,A+,Diabetes,2025-04-29,2025-05-08,Neurology,Urgent,71983,9,Provider A
+P1041,26,Male,O+,Obesity,2025-10-13,2025-10-17,Neurology,Emergency,48005,4,Provider D
+P1042,70,Female,B-,Obesity,2024-05-29,2024-06-07,Pulmonology,Elective,99731,9,Provider A
+P1043,19,Female,AB-,Diabetes,2024-12-05,2024-12-07,General Medicine,Elective,7850,2,Provider D
+P1044,77,Male,B+,Hypertension,2024-05-08,2024-05-10,Neurology,Emergency,33400,2,Provider B
+P1045,88,Female,B-,Arthritis,2025-03-13,2025-03-22,Orthopedics,Emergency,16953,9,Provider B
+P1046,61,Male,A+,Diabetes,2025-05-15,2025-05-27,Orthopedics,Elective,28535,12,Self Pay
+P1047,25,Male,A+,Heart Disease,2024-02-27,2024-03-05,Pulmonology,Elective,80536,7,Provider D
+P1048,64,Male,AB-,Asthma,2024-07-16,2024-07-23,Pulmonology,Elective,80039,7,Provider C
+P1049,52,Male,O-,Asthma,2024-07-29,2024-07-30,Cardiology,Elective,86029,1,Self Pay
+P1050,53,Male,B-,Obesity,2024-02-14,2024-02-27,Cardiology,Emergency,9055,13,Provider B
+P1051,67,Female,B-,Asthma,2024-04-06,2024-04-17,Cardiology,Emergency,43170,11,Provider D
+P1052,21,Male,A+,Arthritis,2024-10-05,2024-10-11,Pulmonology,Urgent,33251,6,Self Pay
+P1053,19,Male,B+,Hypertension,2025-06-18,2025-07-01,Pulmonology,Elective,9532,13,Provider D
+P1054,23,Female,O+,Heart Disease,2025-02-13,2025-02-20,Pulmonology,Urgent,9924,7,Provider B
+P1055,71,Male,AB+,Arthritis,2025-04-05,2025-04-16,Orthopedics,Emergency,53037,11,Self Pay
+P1056,21,Female,O+,Heart Disease,2025-01-25,2025-02-08,Pulmonology,Emergency,83082,14,Provider B
+P1057,71,Female,B-,Heart Disease,2024-02-13,2024-02-19,Orthopedics,Urgent,97115,6,Provider A
+P1058,80,Female,O+,Hypertension,2024-01-27,2024-02-02,Cardiology,Elective,76621,6,Provider B
+P1059,35,Male,A+,Obesity,2024-04-06,2024-04-08,Cardiology,Elective,82926,2,Provider D
+P1060,61,Male,A+,Asthma,2025-07-01,2025-07-07,Cardiology,Elective,83816,6,Provider C
+P1061,51,Male,AB-,Hypertension,2025-09-12,2025-09-16,Neurology,Elective,94654,4,Provider B
+P1062,79,Female,B-,Arthritis,2025-07-20,2025-07-29,Neurology,Urgent,75400,9,Provider C
+P1063,31,Male,AB-,Obesity,2025-12-04,2025-12-16,General Medicine,Urgent,97385,12,Provider A
+P1064,65,Female,B-,Arthritis,2024-08-06,2024-08-07,General Medicine,Emergency,98102,1,Self Pay
+P1065,32,Male,AB+,Obesity,2024-07-03,2024-07-16,General Medicine,Elective,15702,13,Self Pay
+P1066,89,Female,AB+,Arthritis,2024-03-09,2024-03-17,Neurology,Elective,20385,8,Provider C
+P1067,79,Male,O-,Hypertension,2024-05-09,2024-05-14,Neurology,Elective,14336,5,Self Pay
+P1068,57,Male,B-,Obesity,2025-07-20,2025-07-21,General Medicine,Urgent,70421,1,Provider B
+P1069,70,Male,B+,Obesity,2025-08-31,2025-09-04,General Medicine,Elective,36225,4,Provider C
+P1070,41,Female,O+,Heart Disease,2025-08-21,2025-08-22,Pulmonology,Urgent,41021,1,Provider D
+P1071,43,Female,B-,Heart Disease,2025-09-22,2025-09-28,General Medicine,Elective,8782,6,Provider B
+P1072,77,Male,A-,Diabetes,2025-12-20,2025-12-22,Pulmonology,Elective,93877,2,Provider B
+P1073,58,Male,O-,Arthritis,2024-11-29,2024-12-04,Orthopedics,Emergency,94630,5,Provider B
+P1074,46,Female,A-,Heart Disease,2024-06-02,2024-06-09,Neurology,Elective,54111,7,Provider D
+P1075,32,Female,A+,Diabetes,2025-06-30,2025-07-02,General Medicine,Elective,94402,2,Provider A
+P1076,62,Female,AB+,Heart Disease,2024-03-19,2024-03-25,Neurology,Emergency,89585,6,Self Pay
+P1077,82,Male,O+,Arthritis,2025-08-01,2025-08-07,Neurology,Urgent,47719,6,Provider C
+P1078,88,Female,B-,Obesity,2025-02-16,2025-02-21,Neurology,Urgent,54037,5,Provider A
+P1079,26,Male,A-,Asthma,2025-06-29,2025-07-04,Orthopedics,Elective,85103,5,Provider C
+P1080,18,Female,O+,Arthritis,2025-08-31,2025-09-14,Cardiology,Urgent,8513,14,Self Pay
+P1081,25,Male,A+,Hypertension,2024-06-17,2024-06-20,General Medicine,Elective,18335,3,Provider D
+P1082,80,Female,AB+,Heart Disease,2025-11-11,2025-11-21,Cardiology,Emergency,49140,10,Provider B
+P1083,28,Female,B+,Heart Disease,2025-10-24,2025-11-03,Cardiology,Emergency,85373,10,Provider B
+P1084,25,Female,O-,Obesity,2025-08-05,2025-08-16,Cardiology,Elective,82658,11,Provider D
+P1085,52,Female,O+,Hypertension,2025-05-29,2025-06-10,Neurology,Emergency,39840,12,Provider A
+P1086,52,Female,O+,Obesity,2024-11-09,2024-11-11,Pulmonology,Emergency,36007,2,Provider A
+P1087,50,Male,B+,Hypertension,2024-02-01,2024-02-08,Neurology,Elective,61947,7,Provider C
+P1088,22,Female,O+,Asthma,2024-10-13,2024-10-14,Neurology,Elective,98220,1,Provider D
+P1089,58,Female,A+,Heart Disease,2025-08-16,2025-08-22,Cardiology,Emergency,31393,6,Provider A
+P1090,45,Female,A+,Heart Disease,2024-02-12,2024-02-18,Neurology,Urgent,62480,6,Provider D
+P1091,24,Male,B+,Asthma,2025-09-08,2025-09-11,Cardiology,Urgent,93290,3,Self Pay
+P1092,89,Female,O-,Diabetes,2024-01-01,2024-01-03,Pulmonology,Elective,91335,2,Provider B
+P1093,29,Male,B-,Obesity,2025-07-26,2025-08-07,General Medicine,Elective,14107,12,Provider B
+P1094,51,Female,A-,Asthma,2024-09-26,2024-09-28,Cardiology,Urgent,10993,2,Provider B
+P1095,50,Female,B-,Obesity,2024-06-28,2024-07-12,Pulmonology,Emergency,98650,14,Provider D
+P1096,65,Male,O+,Arthritis,2025-06-01,2025-06-14,General Medicine,Urgent,57066,13,Provider D
+P1097,40,Female,A-,Heart Disease,2024-04-12,2024-04-21,Orthopedics,Urgent,47942,9,Provider C
+P1098,79,Male,AB-,Obesity,2024-01-10,2024-01-21,Cardiology,Urgent,21138,11,Provider B
+P1099,54,Male,B+,Hypertension,2025-08-05,2025-08-10,Cardiology,Urgent,49527,5,Provider C
+P1100,61,Female,B+,Obesity,2024-03-30,2024-04-06,Orthopedics,Elective,14190,7,Provider B
+P1101,52,Male,O-,Arthritis,2024-08-13,2024-08-25,Orthopedics,Elective,97259,12,Provider C
+P1102,82,Female,A-,Heart Disease,2025-10-31,2025-11-05,Cardiology,Emergency,83422,5,Provider C
+P1103,64,Female,A+,Asthma,2024-05-05,2024-05-12,Orthopedics,Emergency,60698,7,Self Pay
+P1104,20,Male,A-,Arthritis,2024-07-27,2024-08-09,Neurology,Emergency,87315,13,Provider C
+P1105,18,Male,O+,Heart Disease,2024-04-06,2024-04-10,General Medicine,Emergency,98710,4,Provider D
+P1106,22,Male,A+,Obesity,2024-03-14,2024-03-22,General Medicine,Urgent,34086,8,Provider C
+P1107,31,Male,AB+,Diabetes,2025-09-18,2025-10-01,General Medicine,Elective,22322,13,Provider B
+P1108,44,Female,AB+,Diabetes,2024-07-09,2024-07-20,Neurology,Elective,88569,11,Provider C
+P1109,26,Female,AB-,Hypertension,2025-11-12,2025-11-26,Orthopedics,Emergency,90610,14,Provider A
+P1110,32,Male,AB+,Heart Disease,2025-12-16,2025-12-26,Pulmonology,Emergency,8435,10,Provider B
+P1111,59,Female,B+,Diabetes,2024-02-25,2024-03-09,Orthopedics,Urgent,58331,13,Provider A
+P1112,68,Female,A-,Asthma,2025-12-20,2025-12-31,Cardiology,Urgent,33942,11,Provider B
+P1113,80,Female,AB+,Heart Disease,2025-07-06,2025-07-16,General Medicine,Emergency,64635,10,Provider D
+P1114,69,Female,B-,Asthma,2024-02-01,2024-02-08,Orthopedics,Elective,34059,7,Provider D
+P1115,21,Male,O-,Asthma,2025-06-10,2025-06-20,Pulmonology,Elective,62557,10,Provider D
+P1116,40,Male,B-,Diabetes,2025-07-27,2025-08-01,Cardiology,Elective,57389,5,Provider A
+P1117,32,Female,AB+,Heart Disease,2025-10-28,2025-11-08,Neurology,Emergency,58014,11,Self Pay
+P1118,60,Male,AB-,Obesity,2024-10-10,2024-10-16,Neurology,Elective,37826,6,Provider B
+P1119,46,Male,O-,Arthritis,2025-12-21,2025-12-26,Pulmonology,Urgent,35297,5,Provider D
+P1120,53,Male,O+,Diabetes,2025-05-08,2025-05-15,Cardiology,Urgent,48890,7,Provider B
+P1121,30,Female,B-,Diabetes,2024-07-05,2024-07-17,General Medicine,Emergency,26322,12,Provider A
+P1122,49,Female,AB-,Obesity,2025-05-12,2025-05-14,Orthopedics,Urgent,40739,2,Self Pay
+P1123,88,Female,A-,Heart Disease,2025-03-17,2025-03-22,Cardiology,Emergency,14719,5,Provider A
+P1124,76,Male,A-,Heart Disease,2024-05-09,2024-05-19,Neurology,Elective,84553,10,Provider B
+P1125,45,Female,B-,Asthma,2025-09-30,2025-10-03,Pulmonology,Elective,13314,3,Self Pay
+P1126,83,Female,AB+,Obesity,2024-10-18,2024-10-27,Pulmonology,Elective,98831,9,Self Pay
+P1127,59,Male,AB-,Obesity,2024-04-23,2024-05-06,Orthopedics,Urgent,80164,13,Provider A
+P1128,62,Female,A-,Heart Disease,2024-07-17,2024-07-23,Pulmonology,Emergency,82028,6,Provider D
+P1129,79,Female,O+,Asthma,2024-01-13,2024-01-26,Pulmonology,Elective,41113,13,Provider B
+P1130,74,Male,A+,Diabetes,2024-09-27,2024-10-07,Cardiology,Emergency,20357,10,Provider C
+P1131,23,Male,AB+,Hypertension,2025-08-23,2025-08-26,General Medicine,Elective,25365,3,Provider C
+P1132,45,Male,AB-,Arthritis,2024-08-02,2024-08-09,Orthopedics,Urgent,44029,7,Provider A
+P1133,45,Female,O+,Diabetes,2025-03-19,2025-03-23,Cardiology,Urgent,6737,4,Provider B
+P1134,61,Female,AB-,Heart Disease,2025-05-26,2025-06-09,General Medicine,Emergency,79632,14,Provider B
+P1135,47,Female,O-,Arthritis,2025-03-22,2025-03-25,Cardiology,Urgent,90474,3,Provider A
+P1136,79,Male,O+,Hypertension,2025-12-15,2025-12-23,Cardiology,Urgent,83218,8,Provider B
+P1137,79,Male,AB+,Hypertension,2024-03-14,2024-03-27,Pulmonology,Emergency,32499,13,Provider D
+P1138,18,Female,O-,Asthma,2025-06-20,2025-06-24,General Medicine,Elective,51157,4,Provider A
+P1139,44,Female,AB+,Arthritis,2024-04-10,2024-04-21,Orthopedics,Urgent,61247,11,Provider D
+P1140,79,Male,A-,Asthma,2024-06-24,2024-06-25,Orthopedics,Emergency,46034,1,Provider B
+P1141,20,Male,A+,Diabetes,2025-03-02,2025-03-08,General Medicine,Urgent,5294,6,Provider A
+P1142,87,Male,AB+,Obesity,2024-04-26,2024-05-06,Pulmonology,Urgent,29596,10,Provider B
+P1143,89,Male,AB+,Obesity,2024-06-14,2024-06-25,Neurology,Urgent,16434,11,Provider A
+P1144,44,Female,A-,Obesity,2024-02-10,2024-02-21,Cardiology,Urgent,63382,11,Provider B
+P1145,26,Male,B+,Arthritis,2025-03-04,2025-03-05,Pulmonology,Emergency,43098,1,Provider D
+P1146,79,Female,A-,Obesity,2024-12-09,2024-12-14,General Medicine,Emergency,9655,5,Provider D
+P1147,54,Female,O-,Diabetes,2025-02-27,2025-03-06,Cardiology,Emergency,88029,7,Provider B
+P1148,68,Female,A-,Asthma,2024-12-31,2025-01-06,Orthopedics,Urgent,51228,6,Provider A
+P1149,61,Male,A-,Arthritis,2024-04-29,2024-05-13,Neurology,Urgent,8771,14,Provider C
+P1150,41,Male,A+,Asthma,2025-08-31,2025-09-02,Orthopedics,Urgent,79099,2,Provider D
+P1151,76,Male,A-,Arthritis,2025-10-18,2025-10-29,General Medicine,Emergency,61799,11,Provider D
+P1152,49,Male,AB-,Asthma,2025-12-28,2026-01-01,Cardiology,Urgent,67257,4,Provider C
+P1153,69,Female,AB+,Hypertension,2024-08-16,2024-08-27,General Medicine,Elective,22558,11,Provider B
+P1154,79,Male,AB-,Asthma,2024-05-09,2024-05-11,Cardiology,Urgent,63436,2,Provider A
+P1155,75,Male,A+,Obesity,2024-12-17,2024-12-28,Pulmonology,Elective,97103,11,Provider B
+P1156,69,Female,B-,Hypertension,2024-11-13,2024-11-14,Neurology,Urgent,37376,1,Self Pay
+P1157,29,Male,B+,Asthma,2025-10-10,2025-10-13,Pulmonology,Emergency,92458,3,Provider D
+P1158,56,Female,AB-,Arthritis,2024-12-02,2024-12-05,Pulmonology,Urgent,82924,3,Self Pay
+P1159,19,Female,A+,Arthritis,2024-09-29,2024-10-11,General Medicine,Elective,34332,12,Provider D
+P1160,20,Female,O-,Arthritis,2024-04-26,2024-05-03,Neurology,Elective,51737,7,Provider D
+P1161,73,Female,B-,Heart Disease,2025-01-02,2025-01-03,Cardiology,Urgent,94031,1,Self Pay
+P1162,76,Female,A+,Diabetes,2024-04-03,2024-04-12,Cardiology,Elective,78970,9,Self Pay
+P1163,19,Female,A+,Arthritis,2024-06-16,2024-06-27,Orthopedics,Elective,56952,11,Provider B
+P1164,19,Female,B+,Hypertension,2025-12-15,2025-12-21,Cardiology,Emergency,25991,6,Self Pay
+P1165,71,Female,AB+,Arthritis,2024-12-06,2024-12-10,General Medicine,Urgent,32472,4,Provider B
+P1166,18,Male,AB-,Heart Disease,2025-10-22,2025-10-25,Pulmonology,Urgent,64946,3,Provider B
+P1167,36,Male,O-,Obesity,2025-11-25,2025-11-28,Pulmonology,Urgent,31849,3,Provider B
+P1168,19,Male,O+,Hypertension,2024-05-31,2024-06-02,Pulmonology,Elective,6541,2,Provider D
+P1169,70,Male,AB-,Heart Disease,2025-08-08,2025-08-10,Neurology,Urgent,7765,2,Provider D
+P1170,61,Female,O+,Obesity,2024-09-30,2024-10-14,Cardiology,Urgent,48074,14,Self Pay
+P1171,49,Male,A+,Hypertension,2025-07-07,2025-07-19,General Medicine,Emergency,34283,12,Provider D
+P1172,87,Female,A-,Asthma,2025-05-10,2025-05-23,Neurology,Emergency,5769,13,Self Pay
+P1173,49,Male,O-,Diabetes,2025-12-24,2026-01-03,Orthopedics,Emergency,22806,10,Provider D
+P1174,85,Male,B-,Diabetes,2024-04-10,2024-04-15,General Medicine,Elective,95518,5,Provider A
+P1175,72,Male,A-,Heart Disease,2025-07-10,2025-07-19,General Medicine,Urgent,7972,9,Provider A
+P1176,73,Female,A-,Obesity,2024-03-22,2024-03-24,General Medicine,Emergency,23256,2,Self Pay
+P1177,34,Male,AB-,Diabetes,2025-06-12,2025-06-14,Pulmonology,Emergency,23653,2,Provider D
+P1178,55,Female,O-,Obesity,2024-03-13,2024-03-25,General Medicine,Emergency,91669,12,Provider D
+P1179,41,Female,AB+,Obesity,2024-01-14,2024-01-20,Cardiology,Urgent,44339,6,Provider B
+P1180,86,Male,A+,Heart Disease,2025-03-08,2025-03-21,General Medicine,Urgent,30757,13,Provider C
+P1181,87,Male,A+,Heart Disease,2024-06-05,2024-06-15,Pulmonology,Urgent,47399,10,Self Pay
+P1182,28,Male,A+,Heart Disease,2024-05-11,2024-05-13,General Medicine,Elective,49013,2,Provider C
+P1183,33,Female,A+,Diabetes,2024-12-03,2024-12-15,Orthopedics,Elective,19706,12,Provider C
+P1184,76,Male,AB-,Heart Disease,2025-02-07,2025-02-11,Orthopedics,Emergency,43231,4,Self Pay
+P1185,87,Female,O+,Diabetes,2025-01-10,2025-01-16,Pulmonology,Urgent,32909,6,Provider D
+P1186,20,Female,A+,Heart Disease,2025-07-12,2025-07-17,Cardiology,Emergency,81631,5,Self Pay
+P1187,37,Male,O+,Arthritis,2024-04-16,2024-04-17,Cardiology,Urgent,62572,1,Provider C
+P1188,76,Male,O+,Obesity,2025-09-11,2025-09-17,Neurology,Urgent,90879,6,Provider D
+P1189,53,Female,AB+,Heart Disease,2024-09-21,2024-09-22,Pulmonology,Urgent,68767,1,Provider A
+P1190,36,Female,A+,Hypertension,2024-07-23,2024-07-26,General Medicine,Elective,31469,3,Self Pay
+P1191,84,Female,B+,Obesity,2024-03-19,2024-03-29,Pulmonology,Elective,6313,10,Self Pay
+P1192,36,Male,B-,Obesity,2024-06-03,2024-06-08,Neurology,Urgent,12847,5,Provider D
+P1193,37,Female,A-,Heart Disease,2024-09-03,2024-09-17,Pulmonology,Emergency,55222,14,Provider A
+P1194,88,Male,O+,Asthma,2025-06-14,2025-06-24,Pulmonology,Urgent,79702,10,Provider A
+P1195,69,Female,O-,Heart Disease,2025-06-21,2025-07-04,Neurology,Urgent,14930,13,Provider D
+P1196,50,Female,O-,Obesity,2025-12-29,2026-01-03,Cardiology,Emergency,8285,5,Provider B
+P1197,57,Male,B-,Hypertension,2024-06-02,2024-06-15,General Medicine,Urgent,40863,13,Self Pay
+P1198,56,Female,O-,Obesity,2024-06-02,2024-06-12,Neurology,Emergency,21704,10,Self Pay
+P1199,18,Male,B+,Hypertension,2025-11-16,2025-11-22,Orthopedics,Elective,23705,6,Provider C
+P1200,28,Male,O-,Diabetes,2024-04-01,2024-04-13,Cardiology,Elective,5555,12,Provider D
+P1201,74,Female,A-,Arthritis,2025-03-08,2025-03-18,Orthopedics,Emergency,26323,10,Provider C
+P1202,67,Male,A-,Obesity,2024-12-03,2024-12-11,Cardiology,Elective,75968,8,Provider C
+P1203,40,Male,O+,Heart Disease,2025-04-24,2025-04-29,General Medicine,Elective,71922,5,Provider A
+P1204,48,Female,A+,Diabetes,2025-11-23,2025-12-07,General Medicine,Emergency,58915,14,Self Pay
+P1205,59,Male,AB+,Arthritis,2024-05-10,2024-05-21,Pulmonology,Elective,15619,11,Provider C
+P1206,24,Male,B+,Heart Disease,2025-03-25,2025-03-26,Orthopedics,Urgent,77390,1,Provider A
+P1207,33,Male,O+,Asthma,2024-09-29,2024-10-04,Cardiology,Urgent,64274,5,Provider D
+P1208,77,Female,B+,Heart Disease,2025-08-10,2025-08-13,General Medicine,Emergency,78173,3,Provider C
+P1209,19,Male,A+,Hypertension,2024-06-25,2024-06-29,Neurology,Elective,26225,4,Self Pay
+P1210,18,Female,AB-,Hypertension,2025-11-26,2025-12-09,General Medicine,Urgent,31739,13,Provider C
+P1211,65,Female,O-,Asthma,2025-10-04,2025-10-12,Neurology,Urgent,52708,8,Provider D
+P1212,29,Male,O-,Diabetes,2024-02-18,2024-02-25,Cardiology,Elective,58019,7,Provider C
+P1213,86,Male,AB+,Arthritis,2025-07-20,2025-07-31,General Medicine,Elective,81154,11,Self Pay
+P1214,54,Male,A+,Heart Disease,2025-10-27,2025-11-01,General Medicine,Urgent,12373,5,Provider A
+P1215,49,Female,O+,Hypertension,2024-12-20,2024-12-22,Cardiology,Urgent,40281,2,Self Pay
+P1216,26,Male,AB+,Diabetes,2025-12-12,2025-12-18,General Medicine,Emergency,25187,6,Provider A
+P1217,36,Male,A+,Asthma,2024-11-03,2024-11-14,Neurology,Emergency,72863,11,Provider B
+P1218,65,Male,B-,Obesity,2025-09-21,2025-09-27,General Medicine,Urgent,89085,6,Self Pay
+P1219,20,Male,A-,Hypertension,2024-02-15,2024-02-25,Orthopedics,Emergency,44220,10,Self Pay
+P1220,37,Male,AB+,Asthma,2024-10-28,2024-11-07,Pulmonology,Urgent,12642,10,Provider D
+P1221,41,Female,AB+,Heart Disease,2025-02-11,2025-02-25,Neurology,Urgent,84971,14,Provider C
+P1222,71,Female,O+,Arthritis,2024-07-07,2024-07-18,Orthopedics,Emergency,60556,11,Provider A
+P1223,50,Male,B+,Hypertension,2024-05-08,2024-05-14,Cardiology,Emergency,38760,6,Provider A
+P1224,41,Male,B-,Hypertension,2025-07-14,2025-07-28,Neurology,Elective,43192,14,Provider D
+P1225,89,Male,O+,Heart Disease,2025-06-20,2025-06-29,Pulmonology,Elective,9381,9,Provider D
+P1226,53,Male,A+,Obesity,2024-09-22,2024-10-03,Pulmonology,Elective,24558,11,Provider C
+P1227,55,Female,A+,Diabetes,2024-04-27,2024-05-05,Cardiology,Urgent,35782,8,Provider C
+P1228,42,Male,A+,Arthritis,2025-04-08,2025-04-16,Cardiology,Emergency,9782,8,Self Pay
+P1229,35,Female,AB-,Hypertension,2024-05-23,2024-05-24,Neurology,Urgent,96417,1,Provider B
+P1230,83,Female,A+,Arthritis,2025-03-17,2025-03-22,General Medicine,Emergency,59712,5,Provider C
+P1231,71,Male,B+,Hypertension,2024-07-18,2024-07-25,Cardiology,Urgent,99945,7,Provider D
+P1232,52,Female,B-,Arthritis,2024-06-05,2024-06-11,General Medicine,Elective,24462,6,Provider C
+P1233,78,Female,O-,Asthma,2025-05-01,2025-05-06,Orthopedics,Elective,65030,5,Provider A
+P1234,58,Female,A-,Hypertension,2024-05-13,2024-05-21,Pulmonology,Elective,73519,8,Provider B
+P1235,50,Female,B+,Arthritis,2024-05-27,2024-05-30,General Medicine,Urgent,61411,3,Self Pay
+P1236,85,Male,B+,Diabetes,2024-12-01,2024-12-07,Pulmonology,Emergency,60206,6,Provider A
+P1237,50,Male,AB-,Asthma,2024-03-11,2024-03-16,General Medicine,Emergency,51950,5,Provider A
+P1238,31,Female,O-,Asthma,2024-08-20,2024-08-28,Orthopedics,Elective,7523,8,Provider B
+P1239,38,Male,O-,Diabetes,2024-11-29,2024-12-03,Cardiology,Elective,65926,4,Self Pay
+P1240,65,Male,A-,Arthritis,2025-10-27,2025-11-04,Orthopedics,Elective,14677,8,Provider D
+P1241,37,Male,A-,Heart Disease,2024-03-30,2024-04-09,Cardiology,Elective,80828,10,Self Pay
+P1242,25,Male,O-,Diabetes,2024-11-29,2024-12-13,Cardiology,Emergency,20089,14,Provider C
+P1243,24,Male,A+,Arthritis,2024-07-17,2024-07-19,Pulmonology,Urgent,9581,2,Provider A
+P1244,84,Female,B+,Diabetes,2024-06-09,2024-06-18,Orthopedics,Urgent,16907,9,Provider C
+P1245,34,Male,O+,Diabetes,2025-06-21,2025-07-04,General Medicine,Urgent,10609,13,Provider D
+P1246,50,Male,A-,Hypertension,2024-04-30,2024-05-09,Orthopedics,Urgent,56153,9,Provider C
+P1247,65,Male,AB-,Arthritis,2024-10-27,2024-11-10,Pulmonology,Elective,55539,14,Self Pay
+P1248,76,Male,AB-,Heart Disease,2025-12-24,2026-01-03,Cardiology,Elective,49143,10,Provider C
+P1249,39,Female,A-,Hypertension,2025-07-28,2025-08-07,Pulmonology,Elective,27936,10,Provider D
+P1250,47,Female,O-,Diabetes,2025-03-11,2025-03-24,Neurology,Urgent,55182,13,Provider D
+P1251,55,Female,B-,Obesity,2024-03-08,2024-03-14,Neurology,Elective,18163,6,Provider D
+P1252,68,Female,O+,Diabetes,2025-04-03,2025-04-07,General Medicine,Elective,64758,4,Self Pay
+P1253,71,Male,O+,Diabetes,2025-05-28,2025-06-01,Pulmonology,Emergency,51057,4,Provider D
+P1254,25,Female,A-,Arthritis,2025-02-01,2025-02-14,General Medicine,Emergency,17537,13,Provider A
+P1255,44,Male,A+,Arthritis,2025-09-11,2025-09-17,General Medicine,Elective,27419,6,Provider D
+P1256,44,Male,B-,Hypertension,2024-10-12,2024-10-17,Neurology,Emergency,47578,5,Provider C
+P1257,38,Male,O+,Heart Disease,2025-07-14,2025-07-20,General Medicine,Emergency,79991,6,Provider C
+P1258,47,Male,A-,Hypertension,2024-05-19,2024-05-26,Neurology,Elective,79599,7,Provider C
+P1259,45,Male,AB-,Asthma,2025-12-30,2026-01-06,Cardiology,Elective,5834,7,Self Pay
+P1260,81,Female,O+,Diabetes,2025-07-09,2025-07-18,Pulmonology,Elective,37214,9,Provider C
+P1261,86,Female,AB+,Obesity,2025-08-12,2025-08-20,General Medicine,Elective,97934,8,Self Pay
+P1262,78,Female,B-,Diabetes,2025-12-28,2026-01-10,Neurology,Urgent,7413,13,Self Pay
+P1263,65,Female,B-,Diabetes,2025-09-01,2025-09-07,Orthopedics,Urgent,14505,6,Provider D
+P1264,36,Male,AB+,Hypertension,2024-10-08,2024-10-20,General Medicine,Elective,7105,12,Provider A
+P1265,21,Female,B+,Obesity,2025-10-22,2025-10-28,Cardiology,Emergency,73104,6,Provider D
+P1266,52,Male,AB-,Obesity,2025-07-31,2025-08-14,Cardiology,Elective,63408,14,Provider D
+P1267,81,Female,AB+,Obesity,2025-04-01,2025-04-06,Orthopedics,Elective,42679,5,Self Pay
+P1268,66,Male,O-,Hypertension,2024-03-27,2024-03-28,Neurology,Emergency,84731,1,Self Pay
+P1269,34,Male,O-,Diabetes,2024-03-19,2024-03-28,General Medicine,Urgent,70131,9,Provider C
+P1270,61,Female,A-,Hypertension,2024-07-23,2024-08-01,Neurology,Elective,69280,9,Provider C
+P1271,47,Male,B-,Arthritis,2024-12-02,2024-12-11,Cardiology,Elective,20762,9,Provider D
+P1272,63,Male,B+,Arthritis,2024-09-10,2024-09-21,Neurology,Urgent,63703,11,Provider B
+P1273,23,Female,B+,Hypertension,2024-10-30,2024-11-07,Cardiology,Urgent,86434,8,Provider B
+P1274,54,Male,O+,Obesity,2025-01-14,2025-01-27,Neurology,Emergency,68079,13,Provider C
+P1275,41,Female,O+,Diabetes,2024-05-09,2024-05-19,Orthopedics,Urgent,26577,10,Provider B
+P1276,63,Female,AB+,Hypertension,2025-08-18,2025-08-31,Pulmonology,Urgent,6214,13,Provider C
+P1277,70,Female,B+,Hypertension,2024-10-02,2024-10-05,Orthopedics,Urgent,91339,3,Self Pay
+P1278,77,Male,AB+,Hypertension,2025-11-29,2025-11-30,Orthopedics,Emergency,53114,1,Provider D
+P1279,80,Male,AB-,Asthma,2025-07-11,2025-07-22,Pulmonology,Urgent,94234,11,Provider A
+P1280,49,Male,AB+,Arthritis,2024-07-01,2024-07-13,Pulmonology,Urgent,68230,12,Provider D
+P1281,50,Female,O+,Obesity,2024-09-24,2024-10-06,General Medicine,Emergency,37980,12,Provider C
+P1282,84,Male,B-,Heart Disease,2024-11-17,2024-11-25,General Medicine,Urgent,72194,8,Provider C
+P1283,35,Female,AB+,Obesity,2025-05-26,2025-06-02,Orthopedics,Urgent,82806,7,Provider D
+P1284,42,Female,A+,Heart Disease,2025-09-03,2025-09-16,Orthopedics,Emergency,42792,13,Provider C
+P1285,71,Male,B-,Asthma,2024-03-18,2024-03-23,Cardiology,Elective,50807,5,Provider B
+P1286,75,Female,B+,Hypertension,2024-12-04,2024-12-14,Cardiology,Emergency,27301,10,Provider B
+P1287,84,Male,B+,Asthma,2025-11-04,2025-11-11,General Medicine,Urgent,10141,7,Provider C
+P1288,63,Male,AB+,Asthma,2025-07-09,2025-07-19,General Medicine,Urgent,18777,10,Provider C
+P1289,41,Male,B-,Diabetes,2025-05-23,2025-05-27,Cardiology,Urgent,43346,4,Provider B
+P1290,49,Male,O+,Arthritis,2024-08-25,2024-09-03,Cardiology,Emergency,59703,9,Provider C
+P1291,64,Male,O+,Heart Disease,2024-05-13,2024-05-24,Neurology,Urgent,99977,11,Provider C
+P1292,40,Female,O-,Hypertension,2024-07-10,2024-07-20,Neurology,Urgent,52819,10,Provider D
+P1293,83,Female,B+,Heart Disease,2024-12-21,2025-01-04,Cardiology,Emergency,33469,14,Provider A
+P1294,44,Female,A-,Obesity,2024-10-04,2024-10-06,Neurology,Elective,8845,2,Provider B
+P1295,19,Male,O-,Heart Disease,2024-01-18,2024-01-27,Pulmonology,Elective,28290,9,Provider D
+P1296,34,Male,O+,Obesity,2025-06-07,2025-06-16,General Medicine,Urgent,35699,9,Provider A
+P1297,50,Male,B-,Arthritis,2024-06-28,2024-07-03,General Medicine,Emergency,49252,5,Provider C
+P1298,26,Female,AB-,Obesity,2024-05-02,2024-05-13,Cardiology,Urgent,8293,11,Provider C
+P1299,60,Male,O+,Heart Disease,2024-09-02,2024-09-03,Orthopedics,Emergency,62089,1,Provider D
+P1300,65,Female,B-,Heart Disease,2025-01-07,2025-01-14,Cardiology,Emergency,21608,7,Provider C
+P1301,56,Female,O-,Obesity,2024-02-20,2024-03-01,Neurology,Elective,71273,10,Self Pay
+P1302,59,Male,B+,Asthma,2024-03-11,2024-03-21,Orthopedics,Elective,21619,10,Provider D
+P1303,43,Male,O+,Arthritis,2025-04-24,2025-04-28,Neurology,Emergency,83006,4,Provider A
+P1304,67,Female,AB+,Diabetes,2025-07-13,2025-07-22,Pulmonology,Urgent,92908,9,Provider D
+P1305,42,Male,B-,Hypertension,2024-01-19,2024-01-25,Neurology,Elective,86653,6,Provider B
+P1306,41,Female,B+,Heart Disease,2024-03-24,2024-04-06,Pulmonology,Urgent,19779,13,Provider D
+P1307,30,Male,AB-,Hypertension,2024-06-03,2024-06-06,Pulmonology,Elective,56040,3,Provider C
+P1308,77,Male,AB-,Diabetes,2025-07-18,2025-07-24,Neurology,Elective,99830,6,Provider C
+P1309,24,Female,A-,Hypertension,2025-09-10,2025-09-23,Neurology,Urgent,61325,13,Self Pay
+P1310,74,Male,B-,Diabetes,2024-12-22,2025-01-01,Pulmonology,Elective,26630,10,Self Pay
+P1311,53,Female,O-,Obesity,2025-10-08,2025-10-14,Orthopedics,Elective,17178,6,Self Pay
+P1312,62,Male,A-,Asthma,2025-03-18,2025-03-23,Pulmonology,Urgent,24935,5,Provider A
+P1313,37,Female,A-,Heart Disease,2024-03-09,2024-03-11,General Medicine,Elective,52258,2,Self Pay
+P1314,82,Female,A+,Diabetes,2025-06-06,2025-06-16,Pulmonology,Elective,27784,10,Provider A
+P1315,25,Male,O+,Hypertension,2024-05-22,2024-06-01,Orthopedics,Elective,68722,10,Self Pay
+P1316,33,Female,B-,Heart Disease,2024-07-10,2024-07-12,General Medicine,Urgent,28027,2,Provider A
+P1317,31,Male,A-,Asthma,2025-01-21,2025-01-28,Cardiology,Emergency,62853,7,Provider D
+P1318,32,Male,A+,Obesity,2025-01-12,2025-01-14,Cardiology,Urgent,72359,2,Provider D
+P1319,83,Male,O-,Heart Disease,2025-08-03,2025-08-15,Orthopedics,Emergency,77388,12,Provider C
+P1320,49,Female,B+,Diabetes,2025-06-18,2025-06-24,Pulmonology,Elective,83608,6,Provider A
+P1321,80,Female,AB+,Asthma,2025-11-23,2025-11-28,Neurology,Emergency,81669,5,Provider B
+P1322,68,Male,AB+,Hypertension,2024-10-19,2024-10-23,Orthopedics,Urgent,20111,4,Provider C
+P1323,42,Male,B-,Asthma,2024-01-09,2024-01-16,General Medicine,Urgent,37312,7,Provider D
+P1324,75,Female,A-,Asthma,2024-09-27,2024-10-05,General Medicine,Elective,29161,8,Provider A
+P1325,80,Male,AB+,Arthritis,2025-01-21,2025-01-25,Cardiology,Emergency,72313,4,Self Pay
+P1326,79,Male,O+,Asthma,2024-04-02,2024-04-03,General Medicine,Elective,55374,1,Provider B
+P1327,39,Female,AB+,Asthma,2025-06-12,2025-06-13,Orthopedics,Elective,29014,1,Provider D
+P1328,75,Male,AB+,Heart Disease,2024-06-02,2024-06-03,General Medicine,Urgent,85308,1,Provider C
+P1329,75,Female,AB+,Hypertension,2025-02-08,2025-02-19,Orthopedics,Emergency,51389,11,Provider A
+P1330,66,Male,AB-,Heart Disease,2024-05-28,2024-05-29,Neurology,Emergency,23161,1,Provider B
+P1331,69,Female,A+,Heart Disease,2024-09-23,2024-09-28,Cardiology,Emergency,12490,5,Provider A
+P1332,59,Male,A-,Diabetes,2025-02-25,2025-03-01,General Medicine,Emergency,29502,4,Self Pay
+P1333,87,Male,O+,Heart Disease,2025-09-09,2025-09-22,Orthopedics,Elective,40757,13,Provider C
+P1334,32,Female,A-,Arthritis,2025-04-16,2025-04-30,Pulmonology,Elective,46111,14,Provider A
+P1335,71,Male,AB-,Arthritis,2025-06-30,2025-07-09,Cardiology,Urgent,88245,9,Provider D
+P1336,77,Female,B-,Diabetes,2025-09-22,2025-09-25,Neurology,Elective,63645,3,Provider C
+P1337,25,Male,B-,Obesity,2025-06-09,2025-06-23,Orthopedics,Elective,64055,14,Provider D
+P1338,70,Female,B-,Hypertension,2025-05-17,2025-05-24,Neurology,Urgent,13998,7,Provider A
+P1339,77,Female,O-,Hypertension,2024-01-14,2024-01-25,Neurology,Urgent,33906,11,Provider C
+P1340,22,Female,AB+,Heart Disease,2025-10-13,2025-10-21,General Medicine,Urgent,75192,8,Provider D
+P1341,85,Female,O-,Heart Disease,2024-12-29,2025-01-04,General Medicine,Elective,55477,6,Self Pay
+P1342,23,Male,A+,Obesity,2024-04-28,2024-05-10,Orthopedics,Elective,41901,12,Self Pay
+P1343,64,Male,B-,Heart Disease,2024-08-25,2024-09-07,Pulmonology,Urgent,96271,13,Provider A
+P1344,72,Female,AB-,Hypertension,2025-06-29,2025-07-09,Orthopedics,Urgent,57021,10,Provider C
+P1345,57,Female,O+,Asthma,2024-06-17,2024-06-30,Pulmonology,Urgent,34092,13,Provider B
+P1346,69,Female,A-,Arthritis,2025-06-05,2025-06-06,Neurology,Elective,6242,1,Provider C
+P1347,33,Male,AB+,Asthma,2025-09-25,2025-10-03,Cardiology,Elective,6831,8,Self Pay
+P1348,30,Male,B+,Asthma,2025-10-18,2025-10-28,Orthopedics,Emergency,55721,10,Provider D
+P1349,47,Male,O+,Hypertension,2025-05-30,2025-06-02,Orthopedics,Elective,33511,3,Provider B
+P1350,36,Male,AB+,Asthma,2025-01-31,2025-02-08,Pulmonology,Elective,77782,8,Provider A
+P1351,34,Female,O-,Obesity,2024-04-15,2024-04-27,Neurology,Elective,23302,12,Provider B
+P1352,80,Female,O-,Diabetes,2024-03-25,2024-03-29,Neurology,Urgent,60568,4,Provider A
+P1353,36,Female,O+,Heart Disease,2024-08-01,2024-08-09,Pulmonology,Elective,8232,8,Provider B
+P1354,75,Male,O-,Diabetes,2024-04-30,2024-05-11,Neurology,Urgent,56507,11,Provider A
+P1355,72,Male,B-,Arthritis,2024-05-11,2024-05-12,General Medicine,Emergency,81508,1,Provider A
+P1356,79,Male,A+,Heart Disease,2024-07-15,2024-07-18,Cardiology,Emergency,15683,3,Provider B
+P1357,40,Female,A-,Asthma,2024-01-19,2024-01-25,Orthopedics,Urgent,28664,6,Provider B
+P1358,26,Female,A+,Arthritis,2025-10-03,2025-10-12,Cardiology,Urgent,38172,9,Provider A
+P1359,29,Male,AB+,Heart Disease,2024-01-12,2024-01-14,Orthopedics,Urgent,88641,2,Self Pay
+P1360,18,Female,A-,Obesity,2024-03-21,2024-04-01,General Medicine,Elective,69340,11,Provider B
+P1361,75,Male,AB-,Obesity,2024-11-25,2024-11-26,Neurology,Emergency,92236,1,Provider C
+P1362,18,Male,A-,Obesity,2025-01-26,2025-02-05,Pulmonology,Urgent,16017,10,Provider D
+P1363,51,Female,A+,Obesity,2025-09-28,2025-10-01,General Medicine,Elective,41613,3,Provider A
+P1364,65,Male,O+,Asthma,2024-11-02,2024-11-06,Cardiology,Emergency,91130,4,Provider A
+P1365,18,Female,A-,Diabetes,2024-09-23,2024-10-04,Pulmonology,Elective,81920,11,Provider D
+P1366,33,Male,AB-,Heart Disease,2025-03-22,2025-03-27,Neurology,Emergency,35348,5,Self Pay
+P1367,78,Female,AB-,Asthma,2025-03-16,2025-03-19,General Medicine,Elective,21448,3,Provider D
+P1368,81,Female,AB-,Obesity,2025-10-13,2025-10-26,Pulmonology,Emergency,14491,13,Provider B
+P1369,80,Female,A+,Diabetes,2024-01-02,2024-01-12,General Medicine,Emergency,83648,10,Provider D
+P1370,86,Male,A-,Arthritis,2025-06-03,2025-06-14,General Medicine,Elective,63759,11,Provider A
+P1371,39,Male,B+,Arthritis,2025-10-12,2025-10-14,Neurology,Urgent,49553,2,Provider D
+P1372,84,Female,O+,Arthritis,2025-09-27,2025-09-29,Orthopedics,Emergency,5968,2,Provider C
+P1373,43,Female,B-,Obesity,2024-11-04,2024-11-11,Pulmonology,Urgent,5368,7,Provider B
+P1374,33,Male,A-,Arthritis,2025-06-05,2025-06-14,Neurology,Elective,78960,9,Provider D
+P1375,68,Male,AB-,Hypertension,2025-04-13,2025-04-23,General Medicine,Urgent,40010,10,Provider A
+P1376,74,Male,B+,Heart Disease,2024-07-30,2024-08-01,Neurology,Urgent,59154,2,Provider B
+P1377,46,Female,B-,Heart Disease,2024-04-21,2024-04-28,Orthopedics,Urgent,40851,7,Provider A
+P1378,86,Male,B-,Obesity,2024-01-08,2024-01-15,Pulmonology,Urgent,30496,7,Self Pay
+P1379,64,Male,AB+,Hypertension,2025-04-21,2025-05-02,Orthopedics,Urgent,35936,11,Provider C
+P1380,79,Female,A-,Asthma,2025-04-04,2025-04-11,Cardiology,Emergency,83858,7,Self Pay
+P1381,86,Male,A+,Asthma,2024-09-09,2024-09-12,Pulmonology,Emergency,72005,3,Provider C
+P1382,33,Male,A-,Arthritis,2025-06-09,2025-06-21,Orthopedics,Emergency,42493,12,Provider D
+P1383,65,Male,B+,Diabetes,2025-03-13,2025-03-20,General Medicine,Elective,74795,7,Provider B
+P1384,56,Female,B-,Asthma,2025-10-22,2025-10-23,Pulmonology,Urgent,41390,1,Provider D
+P1385,50,Female,A-,Diabetes,2024-08-23,2024-09-02,Pulmonology,Emergency,15292,10,Provider C
+P1386,40,Female,A+,Heart Disease,2024-11-01,2024-11-02,Neurology,Elective,97377,1,Provider C
+P1387,27,Female,AB+,Diabetes,2025-04-22,2025-04-27,General Medicine,Emergency,33365,5,Provider C
+P1388,86,Female,A-,Heart Disease,2025-11-09,2025-11-11,Cardiology,Emergency,22207,2,Provider A
+P1389,51,Female,O+,Hypertension,2024-01-20,2024-01-29,Orthopedics,Urgent,27912,9,Provider B
+P1390,69,Female,AB+,Hypertension,2024-08-03,2024-08-10,Neurology,Elective,85771,7,Provider D
+P1391,27,Male,A+,Obesity,2024-05-14,2024-05-18,Orthopedics,Urgent,61572,4,Provider D
+P1392,36,Male,B+,Obesity,2024-05-08,2024-05-12,Cardiology,Urgent,24276,4,Self Pay
+P1393,75,Female,B-,Arthritis,2025-02-13,2025-02-15,Cardiology,Emergency,10534,2,Provider C
+P1394,18,Male,A-,Asthma,2025-02-25,2025-03-02,Pulmonology,Urgent,97005,5,Provider C
+P1395,86,Male,A+,Arthritis,2024-10-20,2024-10-24,Cardiology,Elective,40670,4,Provider C
+P1396,21,Female,AB+,Heart Disease,2024-09-02,2024-09-14,Orthopedics,Urgent,67147,12,Provider D
+P1397,33,Male,O+,Arthritis,2025-12-01,2025-12-14,General Medicine,Urgent,41486,13,Self Pay
+P1398,41,Male,A+,Diabetes,2025-07-09,2025-07-10,General Medicine,Urgent,70557,1,Provider A
+P1399,19,Male,O-,Heart Disease,2024-03-26,2024-04-07,Pulmonology,Emergency,39268,12,Provider B
+P1400,49,Male,AB-,Obesity,2025-07-09,2025-07-17,Orthopedics,Elective,86335,8,Provider A
+P1401,41,Male,O+,Hypertension,2025-01-09,2025-01-12,Orthopedics,Emergency,31336,3,Provider D
+P1402,29,Female,AB+,Obesity,2025-03-21,2025-04-04,Cardiology,Emergency,8641,14,Provider C
+P1403,67,Female,B+,Asthma,2025-01-12,2025-01-18,Orthopedics,Emergency,92132,6,Provider B
+P1404,52,Female,B-,Heart Disease,2025-01-24,2025-01-28,Neurology,Emergency,37959,4,Provider D
+P1405,50,Male,AB+,Heart Disease,2025-10-18,2025-10-27,Cardiology,Emergency,18306,9,Provider D
+P1406,50,Female,AB-,Diabetes,2024-02-20,2024-02-27,Neurology,Elective,51182,7,Provider D
+P1407,78,Male,B+,Asthma,2024-08-29,2024-09-07,Pulmonology,Urgent,79123,9,Provider B
+P1408,68,Male,A-,Hypertension,2024-10-20,2024-10-30,General Medicine,Emergency,61326,10,Provider B
+P1409,60,Male,A+,Heart Disease,2025-07-16,2025-07-19,Pulmonology,Emergency,26498,3,Self Pay
+P1410,29,Male,O-,Heart Disease,2024-09-22,2024-09-23,General Medicine,Elective,75198,1,Self Pay
+P1411,84,Female,O+,Diabetes,2024-04-29,2024-05-04,Pulmonology,Elective,32197,5,Provider A
+P1412,82,Female,O+,Arthritis,2025-12-12,2025-12-15,Orthopedics,Urgent,25719,3,Provider B
+P1413,50,Male,A+,Hypertension,2024-09-04,2024-09-10,Neurology,Elective,95201,6,Provider B
+P1414,57,Female,O-,Obesity,2024-03-10,2024-03-18,General Medicine,Urgent,30032,8,Provider B
+P1415,60,Male,A+,Asthma,2024-02-26,2024-03-08,Cardiology,Emergency,64624,11,Self Pay
+P1416,61,Female,A-,Heart Disease,2025-01-16,2025-01-29,Neurology,Emergency,83177,13,Provider D
+P1417,46,Female,AB-,Heart Disease,2024-02-08,2024-02-12,Cardiology,Urgent,46964,4,Provider C
+P1418,30,Male,B+,Obesity,2025-03-18,2025-03-23,Neurology,Elective,35028,5,Self Pay
+P1419,29,Female,AB+,Hypertension,2024-01-18,2024-01-23,Neurology,Urgent,59646,5,Provider B
+P1420,63,Male,O+,Arthritis,2024-12-17,2024-12-21,Pulmonology,Elective,86187,4,Self Pay
+P1421,19,Female,A-,Heart Disease,2024-10-24,2024-10-28,General Medicine,Emergency,13536,4,Provider A
+P1422,52,Male,B+,Hypertension,2024-10-09,2024-10-13,General Medicine,Elective,61747,4,Provider B
+P1423,25,Male,A-,Obesity,2025-08-08,2025-08-12,Neurology,Urgent,50712,4,Provider A
+P1424,43,Female,O-,Diabetes,2024-04-19,2024-04-23,Orthopedics,Urgent,11273,4,Provider B
+P1425,51,Female,O+,Arthritis,2024-06-28,2024-07-03,Orthopedics,Emergency,76820,5,Self Pay
+P1426,24,Male,AB+,Asthma,2025-06-27,2025-06-29,Cardiology,Elective,96228,2,Provider D
+P1427,85,Female,A+,Heart Disease,2024-01-25,2024-01-27,Cardiology,Elective,79353,2,Provider C
+P1428,75,Female,A+,Hypertension,2024-02-26,2024-03-06,Pulmonology,Elective,99491,9,Provider A
+P1429,46,Male,B+,Diabetes,2024-06-28,2024-06-30,Neurology,Emergency,97091,2,Self Pay
+P1430,53,Male,AB+,Asthma,2024-08-19,2024-08-25,Cardiology,Elective,90914,6,Provider D
+P1431,38,Female,AB-,Hypertension,2024-12-08,2024-12-10,Cardiology,Urgent,55830,2,Self Pay
+P1432,53,Male,B-,Hypertension,2025-04-21,2025-04-26,Neurology,Elective,22127,5,Provider A
+P1433,27,Male,O-,Asthma,2025-07-29,2025-08-02,Pulmonology,Emergency,88488,4,Provider C
+P1434,41,Male,B+,Diabetes,2025-03-30,2025-04-11,Cardiology,Elective,16539,12,Self Pay
+P1435,81,Female,B-,Obesity,2024-08-19,2024-08-26,Pulmonology,Elective,51761,7,Provider B
+P1436,66,Female,A-,Diabetes,2024-10-15,2024-10-22,General Medicine,Urgent,51219,7,Provider D
+P1437,53,Male,O-,Arthritis,2024-07-31,2024-08-13,Pulmonology,Elective,19692,13,Self Pay
+P1438,41,Female,A-,Heart Disease,2024-09-14,2024-09-20,Orthopedics,Urgent,88656,6,Provider D
+P1439,40,Male,AB-,Asthma,2025-06-13,2025-06-23,Orthopedics,Urgent,18334,10,Provider B
+P1440,79,Female,AB+,Obesity,2025-11-17,2025-11-22,Pulmonology,Emergency,33615,5,Provider C
+P1441,54,Male,O+,Asthma,2024-08-16,2024-08-17,Orthopedics,Urgent,12903,1,Provider C
+P1442,29,Male,O-,Asthma,2024-08-13,2024-08-25,General Medicine,Urgent,33527,12,Provider B
+P1443,72,Female,B-,Diabetes,2025-08-18,2025-08-21,Neurology,Emergency,20629,3,Provider D
+P1444,30,Male,AB-,Heart Disease,2025-03-10,2025-03-19,Orthopedics,Urgent,63008,9,Self Pay
+P1445,40,Female,O+,Arthritis,2025-02-05,2025-02-19,Orthopedics,Emergency,88276,14,Provider B
+P1446,47,Female,A+,Hypertension,2025-09-13,2025-09-14,Pulmonology,Elective,31708,1,Provider A
+P1447,34,Male,B-,Hypertension,2024-03-28,2024-04-02,General Medicine,Emergency,15860,5,Provider D
+P1448,79,Male,B+,Asthma,2025-08-06,2025-08-08,Neurology,Urgent,22438,2,Provider C
+P1449,30,Female,A+,Heart Disease,2025-06-25,2025-06-29,Pulmonology,Emergency,72300,4,Provider B
+P1450,76,Male,AB-,Obesity,2025-11-14,2025-11-28,Pulmonology,Urgent,76545,14,Provider C
+P1451,36,Male,A+,Diabetes,2024-11-04,2024-11-18,General Medicine,Elective,25842,14,Provider D
+P1452,66,Male,B+,Heart Disease,2024-12-08,2024-12-19,Neurology,Emergency,65213,11,Provider C
+P1453,29,Male,O-,Heart Disease,2025-03-11,2025-03-12,General Medicine,Elective,47372,1,Provider B
+P1454,78,Male,A+,Diabetes,2024-06-25,2024-06-28,Neurology,Urgent,73906,3,Provider D
+P1455,36,Female,AB+,Asthma,2024-05-18,2024-05-28,General Medicine,Urgent,43744,10,Provider A
+P1456,26,Female,B-,Heart Disease,2024-07-12,2024-07-19,Pulmonology,Elective,62442,7,Provider B
+P1457,88,Male,O+,Hypertension,2024-07-04,2024-07-14,Pulmonology,Emergency,90990,10,Self Pay
+P1458,45,Male,A+,Diabetes,2024-08-05,2024-08-08,Cardiology,Emergency,8650,3,Provider B
+P1459,69,Male,B-,Obesity,2024-06-12,2024-06-16,Orthopedics,Urgent,50117,4,Provider D
+P1460,33,Female,A-,Arthritis,2024-06-09,2024-06-11,General Medicine,Elective,96244,2,Provider B
+P1461,86,Male,B-,Asthma,2025-06-08,2025-06-11,Cardiology,Elective,57772,3,Provider A
+P1462,29,Female,O+,Diabetes,2025-08-23,2025-09-01,Orthopedics,Emergency,8190,9,Provider A
+P1463,42,Female,B-,Arthritis,2024-02-11,2024-02-14,General Medicine,Emergency,53113,3,Self Pay
+P1464,69,Female,B+,Arthritis,2024-07-28,2024-08-08,Neurology,Emergency,13789,11,Provider C
+P1465,70,Male,AB-,Obesity,2024-10-01,2024-10-06,Orthopedics,Elective,37125,5,Provider D
+P1466,40,Female,O+,Heart Disease,2024-10-05,2024-10-07,Pulmonology,Emergency,22459,2,Provider D
+P1467,33,Male,AB-,Obesity,2024-09-07,2024-09-11,Cardiology,Emergency,40418,4,Provider C
+P1468,74,Female,O-,Heart Disease,2024-11-05,2024-11-17,Orthopedics,Urgent,52085,12,Provider A
+P1469,56,Male,AB-,Heart Disease,2025-12-20,2026-01-02,Orthopedics,Emergency,23768,13,Provider A
+P1470,70,Female,A-,Diabetes,2024-05-19,2024-05-26,Pulmonology,Emergency,54961,7,Provider B
+P1471,59,Male,B+,Diabetes,2025-06-29,2025-07-13,General Medicine,Elective,86099,14,Self Pay
+P1472,75,Female,O-,Asthma,2025-06-13,2025-06-20,Neurology,Elective,32885,7,Self Pay
+P1473,56,Male,B-,Heart Disease,2024-02-26,2024-03-09,Pulmonology,Urgent,92421,12,Self Pay
+P1474,31,Male,O+,Arthritis,2024-04-21,2024-04-24,Neurology,Emergency,66082,3,Provider B
+P1475,22,Male,A-,Hypertension,2024-01-05,2024-01-10,General Medicine,Urgent,11895,5,Self Pay
+P1476,52,Male,B+,Asthma,2025-02-13,2025-02-14,Orthopedics,Elective,55311,1,Provider C
+P1477,35,Female,O-,Diabetes,2025-02-17,2025-02-27,Neurology,Urgent,94494,10,Provider B
+P1478,26,Female,O-,Obesity,2024-06-30,2024-07-10,Cardiology,Elective,72067,10,Provider C
+P1479,75,Male,A-,Asthma,2024-01-13,2024-01-23,Cardiology,Urgent,76017,10,Provider B
+P1480,34,Female,AB+,Asthma,2024-12-04,2024-12-15,Pulmonology,Urgent,28932,11,Self Pay
+P1481,24,Male,B-,Asthma,2024-09-15,2024-09-16,General Medicine,Emergency,26360,1,Provider C
+P1482,63,Male,A-,Asthma,2024-03-30,2024-04-04,Pulmonology,Urgent,59847,5,Provider C
+P1483,30,Female,O-,Hypertension,2025-09-07,2025-09-20,Pulmonology,Emergency,95365,13,Provider C
+P1484,57,Male,A+,Obesity,2025-11-28,2025-12-08,Pulmonology,Emergency,90468,10,Provider B
+P1485,59,Male,B+,Obesity,2024-09-06,2024-09-15,Cardiology,Emergency,43931,9,Provider D
+P1486,26,Female,A-,Obesity,2024-09-11,2024-09-12,Cardiology,Emergency,60823,1,Self Pay
+P1487,67,Male,AB+,Heart Disease,2025-08-10,2025-08-11,Pulmonology,Urgent,43032,1,Provider C
+P1488,44,Male,O-,Arthritis,2024-04-17,2024-04-21,Cardiology,Elective,86426,4,Provider D
+P1489,83,Male,B-,Obesity,2025-10-29,2025-11-02,General Medicine,Elective,23807,4,Self Pay
+P1490,22,Male,AB-,Asthma,2025-08-16,2025-08-18,Pulmonology,Elective,16767,2,Self Pay
+P1491,46,Female,O-,Asthma,2025-08-11,2025-08-20,Cardiology,Urgent,13071,9,Provider C
+P1492,54,Female,B-,Obesity,2025-04-29,2025-05-13,Neurology,Emergency,58413,14,Provider C
+P1493,55,Female,A-,Obesity,2024-09-14,2024-09-23,Pulmonology,Elective,31149,9,Provider B
+P1494,25,Male,B-,Asthma,2025-09-30,2025-10-13,Pulmonology,Urgent,20540,13,Provider D
+P1495,82,Male,O+,Heart Disease,2024-10-08,2024-10-21,General Medicine,Emergency,75248,13,Provider D
+P1496,34,Female,O+,Diabetes,2024-03-28,2024-03-30,Orthopedics,Elective,96737,2,Provider C
+P1497,88,Male,O+,Diabetes,2024-07-22,2024-08-05,Orthopedics,Emergency,90435,14,Self Pay
+P1498,62,Male,AB+,Obesity,2024-01-16,2024-01-25,General Medicine,Elective,24787,9,Provider C
+P1499,21,Male,AB+,Hypertension,2024-05-30,2024-06-05,General Medicine,Elective,25982,6,Self Pay
+P1500,53,Male,A+,Obesity,2024-09-10,2024-09-18,General Medicine,Elective,27606,8,Self Pay
+P1501,87,Female,AB+,Obesity,2024-07-06,2024-07-16,Orthopedics,Emergency,15150,10,Provider C
+P1502,48,Female,AB-,Diabetes,2024-11-24,2024-12-07,General Medicine,Urgent,90929,13,Provider A
+P1503,36,Female,A-,Asthma,2025-06-27,2025-07-10,Cardiology,Emergency,51936,13,Provider D
+P1504,78,Male,O-,Obesity,2025-01-31,2025-02-04,Pulmonology,Elective,98286,4,Self Pay
+P1505,71,Female,O-,Asthma,2025-05-31,2025-06-02,Pulmonology,Emergency,13593,2,Self Pay
+P1506,56,Female,A+,Asthma,2025-04-03,2025-04-05,Neurology,Urgent,22358,2,Provider A
+P1507,36,Male,AB+,Hypertension,2024-11-25,2024-12-04,Neurology,Emergency,87143,9,Provider B
+P1508,56,Male,AB-,Asthma,2024-06-17,2024-06-18,Pulmonology,Urgent,42381,1,Provider A
+P1509,84,Female,B-,Diabetes,2025-11-23,2025-12-05,Cardiology,Urgent,95347,12,Provider A
+P1510,62,Female,A+,Heart Disease,2024-12-31,2025-01-07,Orthopedics,Emergency,33074,7,Self Pay
+P1511,30,Female,AB-,Heart Disease,2024-06-26,2024-07-07,Orthopedics,Elective,25595,11,Provider D
+P1512,75,Female,B-,Arthritis,2025-10-16,2025-10-30,Cardiology,Urgent,49194,14,Provider A
+P1513,37,Male,AB-,Obesity,2024-12-27,2024-12-30,Orthopedics,Emergency,54377,3,Provider B
+P1514,89,Female,B-,Diabetes,2025-09-30,2025-10-03,General Medicine,Urgent,31853,3,Provider C
+P1515,78,Female,B+,Asthma,2024-02-09,2024-02-11,Pulmonology,Elective,78719,2,Provider A
+P1516,56,Male,AB-,Heart Disease,2025-02-19,2025-03-05,Pulmonology,Emergency,25661,14,Provider A
+P1517,18,Female,O-,Diabetes,2024-12-20,2024-12-30,Cardiology,Emergency,55493,10,Provider B
+P1518,20,Male,O+,Heart Disease,2024-09-11,2024-09-17,Orthopedics,Emergency,41495,6,Provider D
+P1519,79,Male,AB+,Asthma,2024-05-22,2024-06-04,Neurology,Elective,18703,13,Provider A
+P1520,80,Male,B-,Heart Disease,2025-12-10,2025-12-20,Neurology,Urgent,58080,10,Provider A
+P1521,42,Female,B+,Obesity,2025-07-30,2025-08-01,Orthopedics,Emergency,35815,2,Provider D
+P1522,73,Female,AB-,Obesity,2024-01-11,2024-01-21,Neurology,Urgent,34565,10,Provider B
+P1523,50,Male,O-,Arthritis,2025-09-11,2025-09-15,Cardiology,Urgent,68321,4,Provider A
+P1524,55,Female,O+,Arthritis,2024-01-26,2024-02-05,Cardiology,Elective,63453,10,Provider D
+P1525,23,Female,B-,Heart Disease,2025-02-24,2025-03-05,Orthopedics,Emergency,93478,9,Provider A
+P1526,75,Male,AB-,Diabetes,2025-10-24,2025-11-02,Neurology,Urgent,38161,9,Provider C
+P1527,61,Male,AB-,Obesity,2024-08-08,2024-08-14,Cardiology,Emergency,60991,6,Self Pay
+P1528,62,Female,B-,Diabetes,2025-05-10,2025-05-23,Cardiology,Emergency,14716,13,Provider C
+P1529,49,Male,A+,Diabetes,2024-08-24,2024-08-28,General Medicine,Elective,38349,4,Provider A
+P1530,62,Female,A+,Heart Disease,2024-08-24,2024-08-31,General Medicine,Emergency,52098,7,Provider B
+P1531,78,Female,O-,Diabetes,2024-08-06,2024-08-20,Cardiology,Emergency,5132,14,Self Pay
+P1532,64,Female,O+,Obesity,2025-05-01,2025-05-02,Orthopedics,Urgent,56990,1,Provider C
+P1533,38,Female,B-,Asthma,2025-04-05,2025-04-17,Pulmonology,Elective,73921,12,Provider D
+P1534,53,Male,O-,Arthritis,2025-10-24,2025-10-28,Pulmonology,Emergency,41538,4,Provider B
+P1535,36,Male,O-,Asthma,2025-09-26,2025-10-01,Cardiology,Urgent,12213,5,Provider C
+P1536,37,Male,A-,Diabetes,2024-05-23,2024-05-31,Cardiology,Elective,49223,8,Provider D
+P1537,74,Male,AB-,Asthma,2024-07-07,2024-07-19,Cardiology,Elective,96655,12,Provider A
+P1538,35,Female,AB+,Obesity,2024-09-11,2024-09-13,Orthopedics,Urgent,73371,2,Provider D
+P1539,64,Female,AB-,Obesity,2024-03-08,2024-03-20,General Medicine,Urgent,73274,12,Provider C
+P1540,66,Male,A+,Diabetes,2025-09-07,2025-09-12,Cardiology,Urgent,9134,5,Provider C
+P1541,31,Female,O+,Heart Disease,2024-12-01,2024-12-07,Cardiology,Urgent,96428,6,Provider A
+P1542,32,Female,AB-,Asthma,2025-11-01,2025-11-06,Neurology,Urgent,44601,5,Provider D
+P1543,48,Female,B-,Heart Disease,2025-02-12,2025-02-25,Orthopedics,Emergency,78889,13,Provider D
+P1544,18,Male,O-,Heart Disease,2024-10-26,2024-11-04,Cardiology,Emergency,20690,9,Provider A
+P1545,71,Male,B-,Hypertension,2025-08-24,2025-09-03,Neurology,Elective,6909,10,Provider D
+P1546,20,Male,A-,Diabetes,2024-12-22,2024-12-23,Pulmonology,Emergency,96239,1,Provider A
+P1547,33,Female,O+,Arthritis,2024-09-12,2024-09-26,Cardiology,Emergency,85032,14,Provider B
+P1548,74,Male,O-,Obesity,2024-12-18,2024-12-21,Cardiology,Emergency,17062,3,Provider C
+P1549,29,Male,B-,Obesity,2025-06-04,2025-06-18,Neurology,Urgent,80386,14,Provider B
+P1550,33,Male,A+,Diabetes,2025-06-07,2025-06-09,Orthopedics,Elective,98237,2,Self Pay
+P1551,89,Male,AB+,Arthritis,2025-11-24,2025-12-06,Cardiology,Elective,39731,12,Self Pay
+P1552,41,Male,A-,Obesity,2024-10-10,2024-10-23,Pulmonology,Elective,10153,13,Self Pay
+P1553,45,Male,O+,Diabetes,2024-11-07,2024-11-10,Cardiology,Elective,15481,3,Provider A
+P1554,25,Female,A-,Obesity,2024-04-08,2024-04-18,Pulmonology,Emergency,71425,10,Provider D
+P1555,53,Female,A+,Heart Disease,2024-07-15,2024-07-24,General Medicine,Emergency,68600,9,Provider B
+P1556,25,Male,O+,Asthma,2025-04-26,2025-05-09,General Medicine,Urgent,89981,13,Provider B
+P1557,75,Male,A-,Asthma,2024-08-13,2024-08-27,Pulmonology,Elective,76997,14,Provider B
+P1558,77,Female,B+,Obesity,2025-09-06,2025-09-15,Orthopedics,Emergency,33205,9,Provider B
+P1559,67,Female,A+,Hypertension,2025-09-09,2025-09-19,Cardiology,Emergency,93887,10,Self Pay
+P1560,45,Male,A+,Arthritis,2024-12-30,2025-01-01,Cardiology,Urgent,86542,2,Provider B
+P1561,58,Male,A+,Arthritis,2025-01-02,2025-01-16,General Medicine,Urgent,49149,14,Provider D
+P1562,81,Male,B+,Arthritis,2025-07-23,2025-07-26,Pulmonology,Urgent,54112,3,Self Pay
+P1563,44,Male,B+,Heart Disease,2025-08-12,2025-08-26,Cardiology,Emergency,15940,14,Provider B
+P1564,80,Female,B-,Arthritis,2024-03-15,2024-03-19,Cardiology,Emergency,64010,4,Provider A
+P1565,34,Male,O-,Asthma,2024-02-11,2024-02-20,Orthopedics,Urgent,81794,9,Provider C
+P1566,50,Male,AB+,Heart Disease,2025-02-25,2025-02-28,Neurology,Elective,29485,3,Provider C
+P1567,46,Male,A-,Diabetes,2024-06-29,2024-07-12,General Medicine,Urgent,94299,13,Provider C
+P1568,30,Male,B-,Arthritis,2025-06-28,2025-07-05,General Medicine,Urgent,6067,7,Self Pay
+P1569,63,Female,A-,Arthritis,2024-03-11,2024-03-23,Neurology,Urgent,25607,12,Provider B
+P1570,52,Female,AB+,Diabetes,2025-07-21,2025-07-24,Cardiology,Urgent,66597,3,Self Pay
+P1571,23,Female,O-,Arthritis,2024-04-14,2024-04-21,Orthopedics,Emergency,79554,7,Provider D
+P1572,86,Male,B+,Diabetes,2024-07-18,2024-07-25,Orthopedics,Elective,53521,7,Provider A
+P1573,64,Male,O-,Heart Disease,2024-04-10,2024-04-19,General Medicine,Urgent,20187,9,Provider A
+P1574,42,Female,B+,Asthma,2024-11-02,2024-11-04,Orthopedics,Elective,8985,2,Provider C
+P1575,83,Male,AB+,Diabetes,2025-08-08,2025-08-21,Neurology,Elective,48052,13,Provider C
+P1576,27,Male,O-,Hypertension,2025-11-13,2025-11-19,Cardiology,Elective,24563,6,Provider C
+P1577,73,Female,B-,Diabetes,2025-01-11,2025-01-20,Neurology,Urgent,52322,9,Provider B
+P1578,47,Female,O+,Arthritis,2025-10-16,2025-10-28,Pulmonology,Emergency,66245,12,Provider D
+P1579,22,Female,B-,Heart Disease,2025-11-08,2025-11-20,General Medicine,Urgent,56514,12,Provider D
+P1580,50,Female,A-,Obesity,2025-02-02,2025-02-04,Orthopedics,Elective,23608,2,Provider D
+P1581,82,Male,B-,Heart Disease,2024-08-08,2024-08-10,Pulmonology,Elective,72262,2,Provider D
+P1582,35,Male,AB+,Obesity,2025-08-17,2025-08-30,Orthopedics,Emergency,97118,13,Provider C
+P1583,66,Female,A+,Diabetes,2024-06-30,2024-07-14,Cardiology,Urgent,76327,14,Provider A
+P1584,28,Male,A-,Asthma,2024-11-02,2024-11-07,Cardiology,Elective,62225,5,Provider C
+P1585,43,Female,O-,Hypertension,2025-06-05,2025-06-15,Cardiology,Emergency,78994,10,Provider D
+P1586,80,Female,A-,Heart Disease,2025-01-30,2025-02-09,Orthopedics,Elective,22221,10,Provider C
+P1587,76,Male,O+,Arthritis,2024-01-04,2024-01-16,Pulmonology,Emergency,53506,12,Provider D
+P1588,44,Female,B+,Obesity,2024-10-07,2024-10-17,Cardiology,Emergency,25968,10,Self Pay
+P1589,66,Male,O-,Arthritis,2024-08-02,2024-08-10,Pulmonology,Urgent,87606,8,Provider A
+P1590,50,Male,AB-,Asthma,2025-09-01,2025-09-12,Orthopedics,Elective,32937,11,Self Pay
+P1591,18,Male,A-,Obesity,2025-02-23,2025-03-04,Pulmonology,Urgent,67435,9,Provider B
+P1592,38,Male,O-,Heart Disease,2024-04-10,2024-04-12,Orthopedics,Elective,54508,2,Provider C
+P1593,72,Female,O-,Diabetes,2025-06-04,2025-06-09,Orthopedics,Urgent,46831,5,Provider B
+P1594,23,Male,O-,Arthritis,2025-07-26,2025-08-09,General Medicine,Elective,47933,14,Provider C
+P1595,86,Female,B+,Asthma,2024-11-04,2024-11-11,Orthopedics,Urgent,52307,7,Self Pay
+P1596,22,Female,AB-,Heart Disease,2025-10-19,2025-10-25,Orthopedics,Emergency,53340,6,Provider D
+P1597,20,Female,AB+,Heart Disease,2025-05-24,2025-05-30,Neurology,Elective,91338,6,Provider D
+P1598,70,Female,B-,Heart Disease,2024-03-03,2024-03-10,Cardiology,Elective,48601,7,Provider C
+P1599,40,Male,O-,Heart Disease,2025-09-24,2025-09-27,General Medicine,Emergency,80956,3,Provider D
+P1600,70,Male,A+,Obesity,2024-08-13,2024-08-26,General Medicine,Urgent,77178,13,Self Pay
+P1601,54,Female,AB+,Heart Disease,2024-04-14,2024-04-17,General Medicine,Elective,90311,3,Provider D
+P1602,34,Female,O+,Arthritis,2025-02-28,2025-03-10,Neurology,Elective,33754,10,Self Pay
+P1603,18,Male,B+,Asthma,2024-09-11,2024-09-20,Orthopedics,Urgent,48310,9,Provider B
+P1604,68,Female,A-,Obesity,2025-03-04,2025-03-18,Cardiology,Emergency,74893,14,Self Pay
+P1605,62,Male,B+,Heart Disease,2025-03-09,2025-03-17,Pulmonology,Urgent,91799,8,Provider A
+P1606,21,Female,A-,Hypertension,2024-07-25,2024-07-30,Orthopedics,Urgent,53367,5,Provider A
+P1607,79,Male,B+,Hypertension,2024-01-28,2024-02-03,Neurology,Urgent,18201,6,Provider A
+P1608,82,Female,A-,Asthma,2025-11-12,2025-11-23,Orthopedics,Elective,7739,11,Provider C
+P1609,49,Female,O-,Diabetes,2024-12-01,2024-12-13,Orthopedics,Emergency,18231,12,Provider C
+P1610,51,Male,B-,Diabetes,2025-08-10,2025-08-20,Neurology,Emergency,47495,10,Provider C
+P1611,89,Female,A-,Obesity,2025-09-19,2025-09-20,General Medicine,Urgent,26168,1,Self Pay
+P1612,56,Female,AB-,Obesity,2024-03-09,2024-03-19,General Medicine,Elective,37624,10,Provider C
+P1613,43,Male,A-,Obesity,2025-05-27,2025-06-08,Cardiology,Urgent,15635,12,Provider B
+P1614,51,Female,A+,Diabetes,2024-06-15,2024-06-16,Cardiology,Elective,14964,1,Provider A
+P1615,71,Male,A-,Hypertension,2025-12-30,2026-01-03,General Medicine,Elective,32785,4,Self Pay
+P1616,20,Male,A+,Diabetes,2025-01-02,2025-01-04,Pulmonology,Elective,87797,2,Provider A
+P1617,67,Female,O+,Arthritis,2024-09-07,2024-09-18,Orthopedics,Elective,89790,11,Provider C
+P1618,29,Female,O-,Heart Disease,2025-11-16,2025-11-23,Pulmonology,Emergency,81928,7,Self Pay
+P1619,82,Female,A+,Obesity,2024-06-18,2024-06-20,Orthopedics,Elective,17336,2,Provider D
+P1620,71,Female,B-,Hypertension,2024-03-30,2024-04-09,General Medicine,Elective,82475,10,Provider B
+P1621,22,Female,AB+,Asthma,2025-07-14,2025-07-16,Cardiology,Urgent,32412,2,Provider C
+P1622,74,Female,O-,Asthma,2025-03-21,2025-03-26,Cardiology,Urgent,87212,5,Provider C
+P1623,34,Female,A+,Heart Disease,2024-10-20,2024-10-24,Pulmonology,Emergency,80379,4,Provider B
+P1624,64,Male,O-,Hypertension,2024-05-29,2024-06-06,Cardiology,Urgent,50591,8,Provider B
+P1625,40,Female,AB-,Diabetes,2024-05-11,2024-05-15,General Medicine,Elective,66750,4,Provider D
+P1626,31,Male,O-,Diabetes,2025-03-08,2025-03-22,Pulmonology,Urgent,95648,14,Provider C
+P1627,83,Female,O-,Arthritis,2024-02-28,2024-03-11,Orthopedics,Emergency,40454,12,Provider C
+P1628,68,Female,O+,Arthritis,2024-07-17,2024-07-23,Cardiology,Urgent,67672,6,Provider A
+P1629,55,Male,B-,Diabetes,2024-08-02,2024-08-07,Neurology,Urgent,32228,5,Self Pay
+P1630,81,Female,B+,Asthma,2025-07-14,2025-07-25,Cardiology,Emergency,19429,11,Self Pay
+P1631,55,Female,B+,Obesity,2025-04-16,2025-04-30,Orthopedics,Emergency,89294,14,Provider A
+P1632,67,Male,A+,Asthma,2024-09-03,2024-09-05,Pulmonology,Elective,72808,2,Self Pay
+P1633,47,Female,O-,Arthritis,2025-01-16,2025-01-27,Orthopedics,Urgent,87886,11,Provider B
+P1634,68,Female,A+,Heart Disease,2024-08-26,2024-09-08,Neurology,Elective,58015,13,Self Pay
+P1635,80,Female,O+,Diabetes,2025-01-01,2025-01-13,General Medicine,Urgent,93074,12,Self Pay
+P1636,69,Male,O+,Arthritis,2024-06-16,2024-06-30,Cardiology,Urgent,73936,14,Provider A
+P1637,55,Female,A-,Arthritis,2025-07-13,2025-07-21,Pulmonology,Elective,85907,8,Provider D
+P1638,47,Female,AB-,Obesity,2024-02-20,2024-02-22,General Medicine,Urgent,62378,2,Self Pay
+P1639,68,Female,O+,Diabetes,2025-09-01,2025-09-10,Orthopedics,Urgent,42310,9,Self Pay
+P1640,22,Female,A-,Obesity,2025-12-28,2026-01-06,Pulmonology,Urgent,88683,9,Provider D
+P1641,46,Male,B-,Diabetes,2025-11-19,2025-11-22,General Medicine,Emergency,73827,3,Provider A
+P1642,21,Male,A+,Obesity,2025-01-14,2025-01-18,Pulmonology,Elective,40256,4,Provider D
+P1643,27,Female,AB+,Asthma,2025-04-18,2025-04-26,Neurology,Emergency,81428,8,Provider A
+P1644,73,Female,B-,Heart Disease,2024-03-20,2024-03-29,Neurology,Elective,43889,9,Provider B
+P1645,34,Male,O+,Heart Disease,2025-11-27,2025-11-30,Cardiology,Elective,56428,3,Provider A
+P1646,34,Male,B-,Diabetes,2025-01-01,2025-01-06,Cardiology,Urgent,42207,5,Provider B
+P1647,86,Female,B-,Hypertension,2025-04-05,2025-04-16,Neurology,Elective,55255,11,Provider B
+P1648,51,Male,AB-,Arthritis,2025-06-22,2025-06-30,Pulmonology,Emergency,96531,8,Provider A
+P1649,23,Female,AB-,Arthritis,2025-03-27,2025-03-30,Neurology,Emergency,10409,3,Provider C
+P1650,70,Male,AB-,Diabetes,2025-04-08,2025-04-15,Cardiology,Emergency,47438,7,Provider A
+P1651,83,Male,B-,Obesity,2025-04-22,2025-05-03,Neurology,Elective,12869,11,Self Pay
+P1652,60,Male,O+,Hypertension,2025-02-23,2025-03-03,Neurology,Emergency,61862,8,Self Pay
+P1653,40,Male,AB+,Asthma,2025-12-07,2025-12-17,Pulmonology,Elective,92937,10,Provider C
+P1654,72,Female,O-,Obesity,2024-08-01,2024-08-12,General Medicine,Emergency,30958,11,Provider B
+P1655,33,Male,B-,Obesity,2025-01-03,2025-01-17,Cardiology,Emergency,81302,14,Provider C
+P1656,25,Male,A-,Diabetes,2024-04-23,2024-04-26,Pulmonology,Elective,24768,3,Self Pay
+P1657,21,Female,O+,Diabetes,2025-05-17,2025-05-19,Neurology,Emergency,31145,2,Provider C
+P1658,21,Male,B-,Arthritis,2025-09-27,2025-10-07,Neurology,Urgent,80622,10,Provider A
+P1659,73,Male,AB+,Diabetes,2025-08-10,2025-08-23,General Medicine,Elective,31442,13,Provider C
+P1660,42,Female,O-,Diabetes,2024-11-06,2024-11-13,Cardiology,Elective,86948,7,Provider B
+P1661,84,Male,AB-,Diabetes,2025-04-13,2025-04-25,Cardiology,Elective,30596,12,Provider A
+P1662,84,Female,O+,Arthritis,2025-12-08,2025-12-17,Orthopedics,Urgent,80791,9,Provider D
+P1663,44,Female,B+,Asthma,2024-02-13,2024-02-14,Cardiology,Elective,47406,1,Self Pay
+P1664,49,Female,O-,Asthma,2025-02-18,2025-02-21,General Medicine,Emergency,45524,3,Self Pay
+P1665,67,Female,A-,Diabetes,2025-11-28,2025-12-03,Orthopedics,Emergency,28332,5,Provider C
+P1666,78,Male,B-,Arthritis,2024-09-02,2024-09-05,Orthopedics,Emergency,20764,3,Provider A
+P1667,68,Female,AB+,Asthma,2024-03-24,2024-03-25,Neurology,Elective,32563,1,Provider D
+P1668,36,Male,B+,Obesity,2024-07-25,2024-08-01,Neurology,Emergency,92675,7,Provider A
+P1669,38,Male,AB+,Asthma,2024-05-30,2024-06-06,Cardiology,Elective,41370,7,Self Pay
+P1670,22,Male,B+,Asthma,2025-10-29,2025-11-08,Orthopedics,Emergency,10062,10,Provider A
+P1671,59,Male,O+,Arthritis,2025-06-11,2025-06-23,Neurology,Urgent,49645,12,Provider D
+P1672,78,Male,B+,Obesity,2024-06-13,2024-06-21,General Medicine,Urgent,12244,8,Provider C
+P1673,39,Male,A-,Arthritis,2024-05-24,2024-05-29,Neurology,Urgent,11372,5,Provider B
+P1674,38,Male,A-,Diabetes,2024-02-06,2024-02-16,Neurology,Urgent,90501,10,Provider A
+P1675,87,Male,A+,Heart Disease,2024-11-28,2024-12-10,Orthopedics,Elective,69471,12,Provider B
+P1676,18,Male,A-,Asthma,2025-02-06,2025-02-11,Orthopedics,Emergency,21956,5,Self Pay
+P1677,22,Male,O-,Heart Disease,2025-02-17,2025-02-22,Pulmonology,Urgent,45473,5,Provider C
+P1678,29,Female,B+,Arthritis,2024-02-14,2024-02-15,General Medicine,Elective,18894,1,Provider C
+P1679,63,Female,A-,Arthritis,2025-02-05,2025-02-15,Orthopedics,Urgent,74586,10,Provider A
+P1680,51,Female,O+,Arthritis,2024-07-24,2024-07-29,Cardiology,Urgent,21709,5,Provider C
+P1681,66,Male,AB+,Heart Disease,2024-03-02,2024-03-08,General Medicine,Elective,86258,6,Provider A
+P1682,62,Female,AB-,Arthritis,2025-02-23,2025-03-08,General Medicine,Elective,20210,13,Provider A
+P1683,44,Female,AB+,Diabetes,2025-04-12,2025-04-24,Orthopedics,Emergency,54510,12,Provider B
+P1684,43,Female,A+,Arthritis,2024-01-19,2024-01-20,General Medicine,Emergency,43674,1,Provider C
+P1685,64,Male,AB+,Hypertension,2024-12-30,2025-01-10,Orthopedics,Urgent,22733,11,Provider A
+P1686,73,Male,B+,Heart Disease,2024-10-26,2024-11-02,Neurology,Urgent,25080,7,Provider B
+P1687,80,Male,A+,Hypertension,2024-01-07,2024-01-08,Pulmonology,Emergency,58412,1,Provider D
+P1688,65,Male,B+,Arthritis,2025-03-03,2025-03-14,Neurology,Emergency,63971,11,Provider B
+P1689,78,Female,O+,Diabetes,2024-04-26,2024-04-28,Orthopedics,Elective,44709,2,Provider B
+P1690,43,Female,A+,Asthma,2025-08-02,2025-08-04,Orthopedics,Emergency,64846,2,Provider A
+P1691,53,Female,B-,Obesity,2025-05-21,2025-05-26,Neurology,Emergency,70480,5,Self Pay
+P1692,18,Female,O-,Obesity,2025-06-29,2025-07-13,Cardiology,Urgent,57960,14,Self Pay
+P1693,25,Male,O-,Arthritis,2025-12-06,2025-12-16,Cardiology,Emergency,46152,10,Self Pay
+P1694,69,Male,B+,Diabetes,2024-11-20,2024-12-03,Cardiology,Urgent,32250,13,Provider B
+P1695,64,Male,AB+,Heart Disease,2024-02-24,2024-03-02,Orthopedics,Emergency,90765,7,Provider A
+P1696,73,Female,AB-,Hypertension,2024-02-11,2024-02-12,General Medicine,Elective,53137,1,Provider C
+P1697,31,Male,AB-,Hypertension,2024-10-23,2024-11-02,Orthopedics,Emergency,87011,10,Provider B
+P1698,45,Male,B-,Hypertension,2024-08-18,2024-08-19,General Medicine,Emergency,51412,1,Provider B
+P1699,19,Female,A+,Heart Disease,2025-03-28,2025-03-29,Neurology,Emergency,48876,1,Provider A
+P1700,43,Female,B-,Obesity,2025-01-28,2025-02-03,Pulmonology,Urgent,99547,6,Provider D
+P1701,31,Male,B-,Diabetes,2025-06-05,2025-06-07,General Medicine,Elective,78664,2,Provider B
+P1702,76,Male,AB+,Heart Disease,2024-12-23,2024-12-24,Cardiology,Emergency,55227,1,Provider D
+P1703,73,Male,AB-,Hypertension,2025-03-19,2025-03-25,Orthopedics,Urgent,37450,6,Provider D
+P1704,24,Male,A+,Arthritis,2024-05-07,2024-05-21,Neurology,Elective,89433,14,Self Pay
+P1705,20,Male,O+,Asthma,2025-11-21,2025-11-23,Cardiology,Urgent,78704,2,Provider A
+P1706,40,Male,AB+,Heart Disease,2025-02-08,2025-02-14,Neurology,Urgent,11861,6,Provider D
+P1707,35,Female,B-,Heart Disease,2025-01-26,2025-02-05,Pulmonology,Elective,66914,10,Provider A
+P1708,55,Female,B-,Diabetes,2024-07-11,2024-07-19,Orthopedics,Emergency,68888,8,Self Pay
+P1709,32,Female,O+,Diabetes,2025-08-26,2025-08-28,Orthopedics,Urgent,84286,2,Provider A
+P1710,81,Male,B-,Heart Disease,2024-03-18,2024-03-29,Pulmonology,Urgent,66293,11,Provider B
+P1711,45,Female,B-,Hypertension,2024-03-25,2024-04-03,Orthopedics,Emergency,87524,9,Provider D
+P1712,56,Male,B-,Asthma,2024-01-30,2024-02-07,General Medicine,Emergency,73515,8,Provider A
+P1713,74,Male,O-,Diabetes,2025-12-25,2026-01-06,Neurology,Elective,28524,12,Provider C
+P1714,34,Female,AB+,Hypertension,2024-02-18,2024-02-28,Cardiology,Elective,12065,10,Provider A
+P1715,61,Male,A-,Arthritis,2024-05-24,2024-05-25,Pulmonology,Elective,42684,1,Provider D
+P1716,42,Male,AB+,Diabetes,2024-03-09,2024-03-16,General Medicine,Emergency,93720,7,Self Pay
+P1717,34,Female,O+,Hypertension,2024-02-27,2024-03-12,Cardiology,Urgent,38365,14,Self Pay
+P1718,30,Female,B-,Hypertension,2025-11-27,2025-12-10,Cardiology,Urgent,63876,13,Provider D
+P1719,42,Female,AB+,Asthma,2025-07-27,2025-08-06,Pulmonology,Elective,28704,10,Provider B
+P1720,85,Male,O-,Asthma,2025-04-23,2025-04-29,General Medicine,Emergency,62857,6,Provider B
+P1721,27,Female,AB-,Arthritis,2025-03-20,2025-04-03,Cardiology,Urgent,10622,14,Self Pay
+P1722,84,Female,O+,Hypertension,2024-10-22,2024-10-28,Cardiology,Elective,88797,6,Self Pay
+P1723,35,Male,B+,Obesity,2025-11-08,2025-11-14,General Medicine,Urgent,98955,6,Provider D
+P1724,51,Female,AB+,Hypertension,2024-06-19,2024-06-25,Orthopedics,Urgent,96141,6,Provider B
+P1725,25,Female,B+,Asthma,2025-07-28,2025-08-07,Cardiology,Emergency,99707,10,Self Pay
+P1726,57,Female,B-,Obesity,2024-05-26,2024-06-02,Neurology,Emergency,92700,7,Provider B
+P1727,59,Male,O-,Diabetes,2025-04-28,2025-05-10,General Medicine,Urgent,84332,12,Self Pay
+P1728,58,Male,O-,Diabetes,2024-11-01,2024-11-04,Cardiology,Elective,71201,3,Provider A
+P1729,23,Male,AB+,Heart Disease,2025-11-03,2025-11-17,Pulmonology,Emergency,37694,14,Provider C
+P1730,69,Male,O+,Asthma,2025-10-14,2025-10-20,Neurology,Urgent,94766,6,Provider A
+P1731,43,Female,O+,Heart Disease,2025-08-31,2025-09-03,Cardiology,Emergency,27995,3,Self Pay
+P1732,81,Male,O-,Obesity,2025-03-21,2025-03-28,Neurology,Emergency,97320,7,Provider C
+P1733,76,Male,O+,Asthma,2024-08-08,2024-08-15,Neurology,Emergency,85141,7,Provider C
+P1734,73,Female,O-,Arthritis,2025-07-08,2025-07-16,Orthopedics,Urgent,87999,8,Self Pay
+P1735,76,Female,AB+,Hypertension,2025-01-12,2025-01-14,Neurology,Elective,13419,2,Self Pay
+P1736,87,Female,A-,Arthritis,2025-09-11,2025-09-20,Orthopedics,Elective,52952,9,Provider B
+P1737,50,Male,O-,Obesity,2024-09-22,2024-10-05,General Medicine,Elective,38837,13,Self Pay
+P1738,70,Male,B+,Asthma,2024-04-04,2024-04-09,Orthopedics,Emergency,75799,5,Provider D
+P1739,39,Male,O+,Obesity,2024-09-18,2024-09-27,Pulmonology,Urgent,53877,9,Self Pay
+P1740,38,Female,O-,Hypertension,2024-03-11,2024-03-21,Cardiology,Emergency,50687,10,Provider D
+P1741,87,Female,O-,Diabetes,2024-08-06,2024-08-11,General Medicine,Elective,42276,5,Self Pay
+P1742,87,Male,AB+,Diabetes,2025-06-16,2025-06-23,General Medicine,Elective,39523,7,Provider B
+P1743,21,Female,O+,Obesity,2024-04-01,2024-04-12,Pulmonology,Urgent,71055,11,Provider D
+P1744,79,Female,A-,Heart Disease,2024-05-06,2024-05-15,Orthopedics,Emergency,59615,9,Provider A
+P1745,79,Female,AB+,Asthma,2024-03-20,2024-03-24,Cardiology,Elective,15514,4,Provider D
+P1746,41,Male,A-,Asthma,2024-08-25,2024-08-27,Orthopedics,Urgent,52456,2,Provider B
+P1747,72,Female,AB-,Diabetes,2025-01-06,2025-01-15,Neurology,Emergency,12233,9,Provider D
+P1748,26,Female,AB+,Arthritis,2025-04-30,2025-05-13,Orthopedics,Emergency,6102,13,Self Pay
+P1749,20,Male,O+,Hypertension,2025-11-24,2025-11-26,General Medicine,Elective,71133,2,Self Pay
+P1750,48,Male,A+,Arthritis,2024-01-25,2024-01-28,Cardiology,Elective,51715,3,Provider B
+P1751,57,Female,O+,Arthritis,2024-06-04,2024-06-14,Orthopedics,Emergency,90193,10,Provider C
+P1752,53,Female,O+,Obesity,2025-05-31,2025-06-02,Cardiology,Emergency,11256,2,Self Pay
+P1753,41,Male,A-,Diabetes,2025-09-23,2025-09-26,Cardiology,Elective,69800,3,Provider A
+P1754,23,Male,A-,Diabetes,2025-06-13,2025-06-19,Neurology,Emergency,99937,6,Provider B
+P1755,83,Female,O+,Diabetes,2025-12-10,2025-12-13,Neurology,Elective,46548,3,Provider D
+P1756,21,Female,O+,Obesity,2024-02-26,2024-03-07,General Medicine,Emergency,77090,10,Provider D
+P1757,23,Female,O+,Heart Disease,2025-08-27,2025-09-04,Pulmonology,Elective,83200,8,Provider A
+P1758,68,Female,A-,Arthritis,2024-01-19,2024-01-30,Cardiology,Urgent,47367,11,Self Pay
+P1759,79,Male,O+,Obesity,2025-01-18,2025-01-24,Pulmonology,Elective,94922,6,Provider B
+P1760,74,Female,O+,Asthma,2024-07-11,2024-07-18,General Medicine,Elective,75382,7,Provider A
+P1761,83,Female,AB-,Hypertension,2024-08-24,2024-08-25,Cardiology,Urgent,31205,1,Self Pay
+P1762,25,Male,B-,Heart Disease,2025-01-21,2025-01-24,Cardiology,Emergency,30570,3,Provider B
+P1763,43,Female,A+,Asthma,2025-03-01,2025-03-04,Pulmonology,Urgent,35255,3,Provider D
+P1764,68,Male,B+,Arthritis,2024-10-03,2024-10-05,Orthopedics,Elective,26182,2,Provider B
+P1765,62,Female,A+,Diabetes,2024-08-14,2024-08-21,Neurology,Emergency,44373,7,Provider C
+P1766,61,Female,B-,Arthritis,2025-07-05,2025-07-14,Orthopedics,Urgent,48019,9,Provider B
+P1767,22,Male,B+,Obesity,2024-11-18,2024-11-22,Pulmonology,Emergency,67619,4,Provider C
+P1768,87,Male,AB+,Hypertension,2024-06-01,2024-06-13,Neurology,Emergency,21043,12,Provider B
+P1769,43,Female,O+,Obesity,2025-09-30,2025-10-05,Orthopedics,Urgent,50532,5,Provider C
+P1770,85,Female,B-,Heart Disease,2024-08-24,2024-08-27,Neurology,Emergency,70936,3,Provider D
+P1771,36,Female,AB-,Heart Disease,2024-02-24,2024-03-06,Cardiology,Urgent,24239,11,Self Pay
+P1772,37,Male,AB+,Hypertension,2025-03-11,2025-03-20,Orthopedics,Elective,15416,9,Provider C
+P1773,29,Female,O+,Asthma,2025-11-14,2025-11-28,Neurology,Emergency,8412,14,Provider C
+P1774,64,Male,A-,Asthma,2024-04-18,2024-04-22,Neurology,Elective,86976,4,Provider D
+P1775,18,Male,O-,Heart Disease,2024-07-02,2024-07-07,Neurology,Elective,29406,5,Provider C
+P1776,31,Female,B-,Heart Disease,2025-01-02,2025-01-03,Orthopedics,Emergency,6875,1,Provider A
+P1777,81,Male,A-,Diabetes,2024-07-16,2024-07-27,General Medicine,Urgent,42066,11,Provider D
+P1778,55,Female,B-,Asthma,2025-01-05,2025-01-17,Orthopedics,Emergency,10752,12,Provider A
+P1779,54,Female,AB-,Hypertension,2025-01-07,2025-01-20,Pulmonology,Elective,91753,13,Provider D
+P1780,28,Female,B-,Asthma,2025-05-11,2025-05-13,Orthopedics,Elective,83025,2,Provider C
+P1781,20,Female,A-,Diabetes,2025-08-21,2025-09-02,Neurology,Urgent,6353,12,Provider A
+P1782,50,Female,AB-,Obesity,2024-07-19,2024-08-01,Cardiology,Emergency,31986,13,Provider C
+P1783,23,Male,B+,Heart Disease,2025-05-23,2025-06-01,Orthopedics,Elective,91907,9,Provider D
+P1784,67,Male,A+,Heart Disease,2024-11-17,2024-11-19,Orthopedics,Elective,19691,2,Provider C
+P1785,27,Female,O+,Diabetes,2024-10-01,2024-10-06,Neurology,Elective,74847,5,Provider A
+P1786,22,Female,B-,Hypertension,2024-07-29,2024-08-11,Cardiology,Urgent,53075,13,Provider A
+P1787,40,Male,O+,Heart Disease,2025-05-18,2025-05-26,Cardiology,Elective,15794,8,Provider C
+P1788,27,Male,O-,Arthritis,2024-04-27,2024-04-30,Pulmonology,Elective,73470,3,Provider B
+P1789,61,Male,A-,Heart Disease,2025-12-03,2025-12-09,Orthopedics,Emergency,21406,6,Provider D
+P1790,19,Male,O+,Arthritis,2025-07-07,2025-07-11,Cardiology,Emergency,80930,4,Provider D
+P1791,30,Female,A-,Diabetes,2024-02-11,2024-02-22,Cardiology,Elective,31872,11,Provider C
+P1792,57,Female,O+,Diabetes,2024-11-10,2024-11-17,General Medicine,Elective,46708,7,Provider B
+P1793,19,Male,A+,Heart Disease,2024-11-24,2024-12-04,General Medicine,Emergency,25800,10,Provider A
+P1794,82,Female,A+,Asthma,2024-01-17,2024-01-31,Cardiology,Urgent,48397,14,Self Pay
+P1795,80,Male,AB-,Arthritis,2024-10-09,2024-10-22,Pulmonology,Urgent,42909,13,Self Pay
+P1796,34,Female,A+,Hypertension,2024-09-14,2024-09-17,Cardiology,Urgent,26352,3,Provider C
+P1797,26,Male,AB-,Heart Disease,2025-07-28,2025-08-03,Neurology,Urgent,98848,6,Provider B
+P1798,32,Female,A+,Hypertension,2025-07-27,2025-08-08,Orthopedics,Urgent,20438,12,Provider B
+P1799,41,Male,A+,Heart Disease,2025-09-03,2025-09-13,Pulmonology,Urgent,93921,10,Provider D
+P1800,55,Male,A+,Asthma,2024-01-19,2024-01-28,Neurology,Urgent,49999,9,Provider A
+P1801,52,Female,A-,Asthma,2025-06-12,2025-06-23,Pulmonology,Urgent,23482,11,Provider B
+P1802,66,Male,B-,Asthma,2025-02-26,2025-03-08,Neurology,Emergency,37471,10,Self Pay
+P1803,86,Female,AB-,Obesity,2025-04-10,2025-04-11,Orthopedics,Urgent,52279,1,Provider A
+P1804,79,Female,O+,Asthma,2025-01-07,2025-01-10,Orthopedics,Urgent,59213,3,Provider A
+P1805,77,Male,A+,Diabetes,2024-03-21,2024-03-23,General Medicine,Urgent,18026,2,Provider C
+P1806,67,Female,A-,Diabetes,2025-07-04,2025-07-12,Neurology,Elective,90184,8,Provider B
+P1807,26,Female,A-,Obesity,2025-07-01,2025-07-08,General Medicine,Emergency,10435,7,Provider C
+P1808,51,Female,A-,Arthritis,2025-02-27,2025-03-01,Neurology,Emergency,13493,2,Provider B
+P1809,52,Female,AB-,Hypertension,2025-03-04,2025-03-10,General Medicine,Emergency,77227,6,Provider D
+P1810,18,Female,B-,Heart Disease,2025-01-22,2025-01-25,Orthopedics,Urgent,64321,3,Provider C
+P1811,57,Male,AB-,Heart Disease,2025-12-09,2025-12-17,Pulmonology,Urgent,7763,8,Provider C
+P1812,81,Female,O+,Obesity,2025-10-31,2025-11-10,General Medicine,Elective,25389,10,Self Pay
+P1813,39,Female,B-,Diabetes,2024-07-22,2024-08-04,Neurology,Emergency,36498,13,Provider C
+P1814,77,Female,B+,Heart Disease,2024-07-14,2024-07-17,Neurology,Urgent,68755,3,Provider B
+P1815,81,Female,AB+,Diabetes,2025-12-28,2026-01-07,Orthopedics,Emergency,40825,10,Self Pay
+P1816,89,Female,A-,Arthritis,2024-10-11,2024-10-25,Neurology,Elective,21934,14,Provider C
+P1817,28,Male,AB-,Hypertension,2024-07-14,2024-07-23,Cardiology,Elective,10574,9,Provider C
+P1818,31,Female,B+,Arthritis,2024-11-02,2024-11-03,Pulmonology,Elective,43179,1,Provider D
+P1819,77,Male,O-,Obesity,2025-10-25,2025-10-30,General Medicine,Emergency,6587,5,Provider C
+P1820,47,Male,AB-,Asthma,2024-01-14,2024-01-17,Pulmonology,Urgent,47782,3,Provider A
+P1821,52,Male,A+,Asthma,2024-05-25,2024-05-31,Orthopedics,Urgent,59412,6,Self Pay
+P1822,54,Male,AB+,Asthma,2024-02-26,2024-03-07,General Medicine,Elective,65561,10,Provider A
+P1823,22,Female,A+,Arthritis,2025-12-23,2025-12-25,General Medicine,Urgent,82224,2,Self Pay
+P1824,43,Male,B-,Heart Disease,2024-07-28,2024-08-06,Cardiology,Elective,9409,9,Provider D
+P1825,79,Male,AB+,Hypertension,2025-06-12,2025-06-18,Orthopedics,Emergency,76319,6,Provider C
+P1826,21,Female,AB-,Asthma,2024-12-09,2024-12-16,Neurology,Elective,31751,7,Provider C
+P1827,59,Female,O+,Obesity,2025-12-15,2025-12-20,Cardiology,Emergency,43174,5,Provider C
+P1828,35,Female,B+,Obesity,2025-09-02,2025-09-11,Cardiology,Elective,61572,9,Self Pay
+P1829,57,Male,O+,Asthma,2024-10-05,2024-10-06,Pulmonology,Urgent,66416,1,Provider C
+P1830,89,Female,AB-,Asthma,2024-07-27,2024-08-01,Pulmonology,Urgent,17041,5,Provider A
+P1831,56,Female,B-,Hypertension,2025-10-02,2025-10-13,Pulmonology,Elective,28227,11,Provider C
+P1832,31,Male,A+,Asthma,2024-11-30,2024-12-10,Cardiology,Urgent,40201,10,Provider D
+P1833,49,Female,AB+,Hypertension,2024-10-14,2024-10-25,Neurology,Urgent,41069,11,Provider A
+P1834,68,Female,O+,Obesity,2024-09-08,2024-09-14,General Medicine,Urgent,87190,6,Provider C
+P1835,55,Female,AB-,Asthma,2024-09-21,2024-09-28,Pulmonology,Emergency,31370,7,Provider C
+P1836,40,Female,O+,Arthritis,2024-09-27,2024-10-09,Neurology,Urgent,16586,12,Provider B
+P1837,80,Male,AB-,Arthritis,2025-11-30,2025-12-04,Orthopedics,Emergency,55231,4,Self Pay
+P1838,32,Female,A+,Obesity,2025-02-22,2025-03-06,Pulmonology,Elective,10322,12,Provider A
+P1839,42,Female,AB+,Hypertension,2025-12-26,2026-01-08,General Medicine,Urgent,70294,13,Provider B
+P1840,34,Male,B+,Arthritis,2024-07-29,2024-07-30,Orthopedics,Urgent,84468,1,Provider D
+P1841,83,Female,A+,Hypertension,2024-12-30,2025-01-10,Orthopedics,Urgent,34299,11,Self Pay
+P1842,70,Male,O+,Arthritis,2024-03-16,2024-03-24,General Medicine,Elective,95715,8,Provider A
+P1843,68,Female,B+,Arthritis,2025-10-21,2025-10-31,Pulmonology,Emergency,75793,10,Provider C
+P1844,56,Male,AB-,Hypertension,2024-11-16,2024-11-20,Cardiology,Emergency,51501,4,Provider A
+P1845,68,Male,B+,Heart Disease,2025-12-25,2025-12-28,General Medicine,Urgent,62134,3,Provider C
+P1846,87,Male,AB-,Arthritis,2025-03-08,2025-03-20,General Medicine,Elective,14777,12,Self Pay
+P1847,23,Male,A+,Asthma,2024-04-18,2024-04-25,General Medicine,Elective,16249,7,Provider C
+P1848,84,Female,O+,Obesity,2025-10-02,2025-10-14,Orthopedics,Elective,26390,12,Provider D
+P1849,24,Male,B-,Heart Disease,2025-06-05,2025-06-07,Neurology,Elective,25369,2,Provider C
+P1850,68,Female,O+,Hypertension,2024-02-16,2024-02-24,Cardiology,Elective,17881,8,Provider D
+P1851,89,Male,AB-,Heart Disease,2025-01-13,2025-01-27,Pulmonology,Emergency,14587,14,Self Pay
+P1852,59,Male,A-,Diabetes,2024-04-05,2024-04-11,Pulmonology,Emergency,98800,6,Self Pay
+P1853,81,Male,AB+,Diabetes,2024-04-12,2024-04-19,Neurology,Emergency,79327,7,Provider A
+P1854,32,Female,O-,Arthritis,2024-05-25,2024-06-08,General Medicine,Urgent,92911,14,Provider D
+P1855,46,Male,B-,Arthritis,2024-01-27,2024-02-01,Cardiology,Elective,93147,5,Provider D
+P1856,50,Female,B+,Asthma,2025-06-13,2025-06-22,Pulmonology,Urgent,12833,9,Provider B
+P1857,44,Female,B-,Obesity,2025-11-09,2025-11-14,Pulmonology,Elective,52013,5,Provider B
+P1858,53,Female,AB+,Heart Disease,2024-03-22,2024-04-02,General Medicine,Emergency,68620,11,Provider B
+P1859,46,Female,B+,Diabetes,2025-03-03,2025-03-08,Neurology,Urgent,20754,5,Provider C
+P1860,55,Female,AB+,Arthritis,2025-08-06,2025-08-09,Cardiology,Emergency,83113,3,Provider B
+P1861,74,Female,B+,Obesity,2025-04-23,2025-05-04,Neurology,Elective,91784,11,Provider D
+P1862,44,Female,B-,Heart Disease,2024-06-10,2024-06-11,Neurology,Elective,40282,1,Provider C
+P1863,72,Female,B+,Arthritis,2025-02-05,2025-02-07,Cardiology,Elective,41737,2,Self Pay
+P1864,50,Female,B+,Arthritis,2025-05-22,2025-05-30,Cardiology,Emergency,29124,8,Provider A
+P1865,85,Male,A-,Diabetes,2024-02-07,2024-02-08,Pulmonology,Elective,75102,1,Provider B
+P1866,83,Male,O+,Diabetes,2025-05-25,2025-06-01,Pulmonology,Emergency,7196,7,Self Pay
+P1867,27,Male,O+,Arthritis,2025-01-27,2025-02-10,Cardiology,Urgent,66527,14,Provider D
+P1868,22,Male,O-,Hypertension,2025-12-13,2025-12-27,Orthopedics,Elective,90395,14,Provider A
+P1869,55,Male,O-,Arthritis,2025-05-08,2025-05-13,Pulmonology,Elective,16345,5,Self Pay
+P1870,30,Female,AB-,Obesity,2024-07-18,2024-07-21,Orthopedics,Elective,39077,3,Provider A
+P1871,48,Female,AB-,Arthritis,2024-09-11,2024-09-23,Cardiology,Urgent,71400,12,Provider B
+P1872,64,Female,AB-,Asthma,2024-06-27,2024-07-09,Pulmonology,Elective,17055,12,Provider D
+P1873,69,Female,A-,Asthma,2025-06-30,2025-07-11,Neurology,Emergency,90283,11,Provider A
+P1874,73,Female,O-,Asthma,2025-08-16,2025-08-23,Cardiology,Emergency,49484,7,Self Pay
+P1875,32,Female,AB+,Hypertension,2025-01-23,2025-02-01,General Medicine,Elective,82514,9,Provider B
+P1876,46,Female,AB-,Hypertension,2025-02-01,2025-02-03,Orthopedics,Elective,95135,2,Provider B
+P1877,25,Male,AB-,Arthritis,2024-06-06,2024-06-14,Cardiology,Urgent,40771,8,Self Pay
+P1878,22,Male,B-,Asthma,2024-01-04,2024-01-13,Cardiology,Urgent,62654,9,Self Pay
+P1879,46,Male,A+,Hypertension,2024-06-15,2024-06-26,Pulmonology,Urgent,51540,11,Provider A
+P1880,64,Male,AB+,Diabetes,2025-04-12,2025-04-15,Pulmonology,Elective,88151,3,Provider C
+P1881,85,Female,AB-,Arthritis,2025-02-12,2025-02-14,Pulmonology,Urgent,34377,2,Provider B
+P1882,62,Female,AB-,Obesity,2025-02-15,2025-02-22,General Medicine,Urgent,54573,7,Provider A
+P1883,19,Female,AB-,Heart Disease,2024-07-22,2024-07-27,Pulmonology,Emergency,47733,5,Self Pay
+P1884,44,Male,A+,Arthritis,2024-07-12,2024-07-17,Cardiology,Urgent,16760,5,Provider A
+P1885,53,Female,A+,Heart Disease,2024-08-22,2024-09-01,Pulmonology,Emergency,30762,10,Self Pay
+P1886,53,Female,A-,Asthma,2025-12-18,2025-12-23,Neurology,Emergency,55986,5,Provider D
+P1887,43,Female,AB+,Heart Disease,2024-05-29,2024-06-02,Pulmonology,Urgent,39332,4,Self Pay
+P1888,60,Male,A-,Asthma,2024-06-07,2024-06-20,General Medicine,Emergency,45100,13,Self Pay
+P1889,44,Female,B+,Diabetes,2024-10-05,2024-10-10,Neurology,Elective,9944,5,Self Pay
+P1890,86,Male,A+,Heart Disease,2025-02-07,2025-02-20,Cardiology,Elective,53825,13,Provider C
+P1891,37,Male,B-,Arthritis,2025-11-08,2025-11-12,Cardiology,Urgent,18877,4,Self Pay
+P1892,28,Male,O-,Asthma,2024-11-06,2024-11-19,Orthopedics,Elective,34990,13,Provider B
+P1893,55,Male,B-,Arthritis,2024-03-08,2024-03-14,Neurology,Emergency,60283,6,Provider B
+P1894,23,Female,O-,Hypertension,2025-04-07,2025-04-11,Orthopedics,Elective,8258,4,Provider A
+P1895,89,Male,A+,Asthma,2024-03-28,2024-03-30,Neurology,Urgent,36629,2,Provider C
+P1896,40,Male,A+,Heart Disease,2024-08-04,2024-08-13,Neurology,Urgent,42579,9,Provider A
+P1897,64,Female,A+,Asthma,2024-01-01,2024-01-03,General Medicine,Emergency,27958,2,Provider B
+P1898,63,Female,A-,Arthritis,2024-05-14,2024-05-23,Orthopedics,Urgent,44465,9,Provider B
+P1899,29,Male,AB+,Diabetes,2025-11-27,2025-12-07,General Medicine,Elective,90853,10,Provider D
+P1900,30,Female,O-,Asthma,2024-12-16,2024-12-22,Neurology,Urgent,20775,6,Self Pay
+P1901,79,Male,AB+,Heart Disease,2024-05-19,2024-05-28,Cardiology,Emergency,81575,9,Provider B
+P1902,77,Male,A-,Hypertension,2025-09-09,2025-09-18,Neurology,Urgent,99633,9,Provider A
+P1903,60,Male,A-,Obesity,2024-05-12,2024-05-15,General Medicine,Elective,39207,3,Provider A
+P1904,85,Male,O+,Diabetes,2025-09-11,2025-09-12,Orthopedics,Emergency,27553,1,Self Pay
+P1905,22,Female,B-,Hypertension,2024-06-26,2024-06-27,Orthopedics,Elective,58632,1,Self Pay
+P1906,54,Male,B-,Asthma,2024-12-23,2024-12-26,General Medicine,Emergency,5055,3,Provider D
+P1907,89,Female,B+,Arthritis,2025-01-14,2025-01-19,Orthopedics,Urgent,93697,5,Provider C
+P1908,48,Female,AB-,Arthritis,2025-10-19,2025-11-01,Pulmonology,Emergency,37873,13,Provider A
+P1909,26,Female,A-,Heart Disease,2025-03-25,2025-03-28,Cardiology,Emergency,85720,3,Self Pay
+P1910,68,Female,O-,Arthritis,2025-08-08,2025-08-20,Cardiology,Urgent,71205,12,Provider A
+P1911,46,Male,O+,Diabetes,2025-04-07,2025-04-16,Cardiology,Elective,83199,9,Self Pay
+P1912,57,Female,O+,Arthritis,2024-04-17,2024-04-26,Orthopedics,Urgent,30318,9,Provider B
+P1913,58,Male,AB-,Heart Disease,2024-05-01,2024-05-04,Orthopedics,Emergency,38734,3,Provider A
+P1914,28,Female,AB+,Obesity,2024-01-17,2024-01-20,Neurology,Urgent,87227,3,Provider B
+P1915,40,Female,AB-,Asthma,2024-07-14,2024-07-26,Neurology,Emergency,23522,12,Provider A
+P1916,18,Male,AB-,Asthma,2024-11-22,2024-12-06,Cardiology,Urgent,16656,14,Provider C
+P1917,63,Male,AB-,Arthritis,2024-11-13,2024-11-18,Pulmonology,Urgent,20893,5,Provider D
+P1918,38,Male,B-,Hypertension,2025-04-23,2025-04-25,Neurology,Elective,21493,2,Provider B
+P1919,53,Female,A-,Asthma,2024-09-08,2024-09-14,Neurology,Emergency,8632,6,Self Pay
+P1920,71,Female,B+,Obesity,2025-05-17,2025-05-24,Orthopedics,Elective,93648,7,Provider C
+P1921,74,Male,A-,Arthritis,2024-04-28,2024-05-11,Pulmonology,Emergency,66779,13,Provider A
+P1922,18,Male,AB+,Heart Disease,2025-11-04,2025-11-13,Cardiology,Urgent,43452,9,Provider B
+P1923,80,Male,A+,Obesity,2025-12-10,2025-12-16,Neurology,Emergency,18266,6,Provider A
+P1924,71,Male,AB-,Arthritis,2025-05-12,2025-05-15,Pulmonology,Elective,66607,3,Provider A
+P1925,72,Female,A-,Obesity,2025-04-30,2025-05-12,Pulmonology,Elective,21940,12,Provider A
+P1926,57,Male,AB+,Asthma,2024-02-14,2024-02-19,Cardiology,Elective,29003,5,Provider D
+P1927,32,Male,A+,Heart Disease,2024-11-09,2024-11-13,Pulmonology,Emergency,39815,4,Provider D
+P1928,38,Male,A+,Arthritis,2024-06-27,2024-07-02,Pulmonology,Elective,35869,5,Self Pay
+P1929,64,Male,AB-,Diabetes,2025-02-21,2025-03-01,Pulmonology,Elective,54297,8,Provider B
+P1930,70,Female,B+,Heart Disease,2025-07-09,2025-07-17,Neurology,Elective,65107,8,Provider C
+P1931,26,Male,O-,Diabetes,2024-03-18,2024-03-24,Cardiology,Urgent,87793,6,Provider C
+P1932,69,Female,B-,Obesity,2024-11-21,2024-11-22,Pulmonology,Urgent,21682,1,Provider C
+P1933,74,Male,A-,Hypertension,2025-11-20,2025-11-28,Pulmonology,Emergency,24622,8,Provider A
+P1934,43,Male,A+,Heart Disease,2024-12-22,2024-12-30,Neurology,Emergency,35408,8,Provider D
+P1935,58,Female,A-,Obesity,2025-02-19,2025-02-21,Cardiology,Elective,13837,2,Provider B
+P1936,52,Male,O-,Diabetes,2025-05-29,2025-06-02,Orthopedics,Urgent,69210,4,Provider A
+P1937,80,Female,B-,Asthma,2024-08-01,2024-08-13,Neurology,Elective,20407,12,Provider D
+P1938,42,Female,O-,Asthma,2024-03-14,2024-03-16,Cardiology,Elective,34309,2,Provider D
+P1939,55,Male,B-,Hypertension,2025-07-16,2025-07-20,Pulmonology,Urgent,76918,4,Provider B
+P1940,19,Female,O+,Heart Disease,2025-08-01,2025-08-13,Cardiology,Urgent,98190,12,Provider B
+P1941,24,Female,B-,Heart Disease,2025-05-23,2025-06-05,Cardiology,Urgent,23895,13,Provider B
+P1942,51,Female,AB-,Heart Disease,2024-11-27,2024-12-10,Cardiology,Emergency,91912,13,Provider A
+P1943,34,Female,B+,Obesity,2024-04-02,2024-04-12,Orthopedics,Emergency,5370,10,Self Pay
+P1944,60,Female,O-,Hypertension,2025-11-18,2025-11-25,Cardiology,Elective,5486,7,Provider B
+P1945,76,Female,A+,Heart Disease,2025-10-18,2025-10-27,Orthopedics,Emergency,28762,9,Self Pay
+P1946,68,Female,AB-,Obesity,2025-06-02,2025-06-16,Pulmonology,Urgent,31613,14,Provider A
+P1947,71,Female,O+,Asthma,2024-09-25,2024-10-09,Orthopedics,Urgent,8196,14,Self Pay
+P1948,41,Male,B+,Diabetes,2025-01-10,2025-01-18,Pulmonology,Emergency,99937,8,Provider C
+P1949,42,Male,A-,Obesity,2024-01-04,2024-01-16,Pulmonology,Elective,81349,12,Self Pay
+P1950,88,Female,AB-,Asthma,2024-05-17,2024-05-26,Orthopedics,Elective,69839,9,Provider B
+P1951,69,Male,O-,Asthma,2024-08-18,2024-08-26,Neurology,Emergency,46916,8,Provider A
+P1952,87,Female,AB+,Diabetes,2025-08-22,2025-08-24,General Medicine,Elective,13572,2,Provider B
+P1953,50,Female,AB+,Asthma,2025-06-12,2025-06-19,Cardiology,Elective,33225,7,Provider C
+P1954,66,Male,A+,Hypertension,2024-02-21,2024-02-23,General Medicine,Elective,50853,2,Provider B
+P1955,46,Female,B-,Diabetes,2025-10-07,2025-10-20,Cardiology,Urgent,54390,13,Provider B
+P1956,80,Female,A+,Asthma,2025-12-23,2026-01-04,Cardiology,Urgent,37275,12,Provider B
+P1957,39,Female,AB+,Arthritis,2024-11-20,2024-12-01,Pulmonology,Emergency,77379,11,Provider D
+P1958,43,Female,A-,Obesity,2025-12-31,2026-01-02,Cardiology,Urgent,6105,2,Provider C
+P1959,45,Male,O+,Asthma,2025-12-17,2025-12-21,Cardiology,Elective,64896,4,Provider B
+P1960,66,Female,O+,Hypertension,2025-12-23,2025-12-24,Orthopedics,Urgent,48209,1,Provider B
+P1961,88,Female,O-,Heart Disease,2024-10-03,2024-10-08,General Medicine,Emergency,47487,5,Provider B
+P1962,66,Female,O+,Asthma,2025-06-19,2025-06-25,Orthopedics,Urgent,23051,6,Provider A
+P1963,37,Male,O-,Heart Disease,2025-04-30,2025-05-09,Cardiology,Elective,99244,9,Provider D
+P1964,80,Female,AB-,Arthritis,2025-05-30,2025-06-09,Pulmonology,Elective,82400,10,Provider A
+P1965,78,Male,O-,Asthma,2024-05-31,2024-06-08,Orthopedics,Emergency,71961,8,Provider D
+P1966,66,Male,AB-,Diabetes,2025-04-27,2025-04-29,Orthopedics,Urgent,65156,2,Provider B
+P1967,88,Female,O-,Heart Disease,2024-09-15,2024-09-16,Neurology,Urgent,62175,1,Provider C
+P1968,18,Female,AB+,Arthritis,2024-11-19,2024-11-21,Cardiology,Urgent,11849,2,Self Pay
+P1969,30,Male,AB+,Diabetes,2024-06-16,2024-06-23,Pulmonology,Elective,23976,7,Self Pay
+P1970,68,Female,B-,Diabetes,2025-11-18,2025-11-22,Orthopedics,Emergency,61866,4,Provider B
+P1971,73,Male,AB-,Diabetes,2024-11-05,2024-11-15,Orthopedics,Urgent,52078,10,Provider A
+P1972,79,Male,B+,Diabetes,2025-04-23,2025-04-28,Pulmonology,Elective,36113,5,Provider C
+P1973,49,Female,AB-,Asthma,2024-02-25,2024-03-08,Cardiology,Elective,20401,12,Provider D
+P1974,47,Female,O-,Obesity,2025-09-11,2025-09-18,Neurology,Elective,17884,7,Provider B
+P1975,46,Male,O-,Asthma,2025-04-17,2025-04-20,Orthopedics,Urgent,89360,3,Provider C
+P1976,66,Male,B+,Asthma,2024-10-22,2024-11-01,Neurology,Urgent,42563,10,Provider C
+P1977,62,Male,A+,Arthritis,2025-04-05,2025-04-07,General Medicine,Urgent,39414,2,Provider D
+P1978,47,Male,O-,Arthritis,2024-11-19,2024-12-02,Cardiology,Urgent,21142,13,Provider C
+P1979,33,Female,B-,Obesity,2024-05-20,2024-05-27,General Medicine,Urgent,76492,7,Provider A
+P1980,57,Female,O+,Arthritis,2025-10-28,2025-11-02,General Medicine,Urgent,84464,5,Provider A
+P1981,36,Female,O+,Hypertension,2024-09-18,2024-10-02,General Medicine,Urgent,80257,14,Provider A
+P1982,35,Female,A-,Obesity,2025-02-23,2025-02-24,Cardiology,Urgent,81693,1,Provider C
+P1983,18,Female,A-,Arthritis,2024-08-28,2024-08-29,Cardiology,Urgent,40135,1,Provider A
+P1984,64,Male,O+,Obesity,2024-12-20,2024-12-29,Pulmonology,Elective,77232,9,Provider D
+P1985,83,Female,O+,Asthma,2025-08-11,2025-08-16,Neurology,Urgent,32862,5,Provider C
+P1986,55,Female,AB+,Asthma,2024-06-28,2024-06-29,Neurology,Emergency,10190,1,Self Pay
+P1987,68,Female,B-,Obesity,2024-03-06,2024-03-13,Pulmonology,Elective,75199,7,Provider C
+P1988,80,Female,B+,Hypertension,2024-12-13,2024-12-22,Pulmonology,Urgent,9331,9,Provider D
+P1989,21,Female,A-,Hypertension,2024-06-19,2024-06-30,General Medicine,Emergency,57186,11,Self Pay
+P1990,18,Male,AB+,Obesity,2025-04-18,2025-04-19,Pulmonology,Urgent,49648,1,Provider C
+P1991,25,Male,AB+,Arthritis,2025-06-17,2025-06-27,Orthopedics,Emergency,33549,10,Provider A
+P1992,46,Male,B+,Heart Disease,2025-01-01,2025-01-15,Neurology,Emergency,86782,14,Provider B
+P1993,72,Female,AB+,Hypertension,2024-04-16,2024-04-29,Pulmonology,Emergency,30761,13,Provider B
+P1994,20,Male,AB-,Diabetes,2025-03-14,2025-03-18,Orthopedics,Emergency,8262,4,Provider A
+P1995,49,Male,B-,Asthma,2024-08-14,2024-08-28,Orthopedics,Elective,56259,14,Provider B
+P1996,27,Female,O+,Obesity,2025-03-19,2025-03-22,Orthopedics,Elective,77572,3,Provider B
+P1997,51,Female,O-,Diabetes,2025-03-17,2025-03-22,Orthopedics,Emergency,58472,5,Provider A
+P1998,72,Female,B+,Obesity,2025-01-30,2025-02-06,General Medicine,Urgent,92858,7,Provider A
+P1999,49,Male,O+,Asthma,2025-12-28,2026-01-05,Orthopedics,Emergency,89667,8,Provider C
+P2000,67,Male,O+,Asthma,2025-08-03,2025-08-16,General Medicine,Elective,9677,13,Provider C
